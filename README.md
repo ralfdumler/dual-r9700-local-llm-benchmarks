@@ -8,6 +8,8 @@ An update to the open-source inference engine llama.cpp and changes to two setti
 
 The gain depends on the workload. Throughput rose by 49% with four clients and by 20% with one. With eight clients, the two settings alone raised it by 43% for answers of 200 tokens, but by only 11% for answers of 1,000. When all requests begin with the same long text, both settings together almost halve throughput, and [only one of them is useful](#when-the-copies-are-useful).
 
+The article [llama-server on two AMD GPUs: an update and two settings double throughput for eight clients](https://huggingface.co/blog/qmonaventures/llama-server-throughput-two-amd-gpus) presents the results and their implications for the architecture of a local AI platform.
+
 **In this repository**
 
 - [`copy_costs.py`](copy_costs.py) reads a `llama-server` log and shows [what the copies cost and what they save](#measuring-an-existing-server).
