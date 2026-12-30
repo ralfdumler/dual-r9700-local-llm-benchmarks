@@ -1,0 +1,133 @@
+run,llama_cpp,layout,copies,slots,clients,block,saves,save_s,checkpoints,checkpoint_s,level_s
+december,1.2.0,one card,default,8,1,B01,8,0.583,8,0.417,56.631
+december,1.2.0,one card,default,8,1,B02,8,0.582,8,0.420,56.592
+december,1.2.0,one card,default,8,1,B03,8,0.580,8,0.414,56.609
+december,1.2.0,one card,default,8,4,B01,16,1.251,16,0.840,43.171
+december,1.2.0,one card,default,8,4,B02,16,1.263,16,0.842,43.193
+december,1.2.0,one card,default,8,4,B03,16,1.246,16,0.827,43.176
+december,1.2.0,one card,default,8,8,B01,24,2.415,26,1.365,43.749
+december,1.2.0,one card,default,8,8,B02,24,2.438,27,1.423,43.916
+december,1.2.0,one card,default,8,8,B03,24,2.419,26,1.337,43.716
+december,1.2.0,layer split,default,8,1,B01,8,0.605,8,0.423,57.251
+december,1.2.0,layer split,default,8,1,B02,8,0.619,8,0.439,58.185
+december,1.2.0,layer split,default,8,1,B03,8,0.594,8,0.425,57.345
+december,1.2.0,layer split,default,8,4,B01,16,1.320,16,0.847,41.608
+december,1.2.0,layer split,default,8,4,B02,16,1.375,16,0.883,41.867
+december,1.2.0,layer split,default,8,4,B03,16,1.296,16,0.847,41.681
+december,1.2.0,layer split,default,8,8,B01,24,2.619,25,1.331,40.606
+december,1.2.0,layer split,default,8,8,B02,24,2.739,27,1.501,41.081
+december,1.2.0,layer split,default,8,8,B03,24,2.638,27,1.441,40.849
+december,1.2.0,layer split,cache off,8,1,B01,0,0.000,8,0.462,56.828
+december,1.2.0,layer split,cache off,8,1,B02,0,0.000,8,0.475,57.617
+december,1.2.0,layer split,cache off,8,1,B03,0,0.000,8,0.460,56.815
+december,1.2.0,layer split,cache off,8,4,B01,0,0.000,16,0.904,41.205
+december,1.2.0,layer split,cache off,8,4,B02,0,0.000,16,0.938,41.902
+december,1.2.0,layer split,cache off,8,4,B03,0,0.000,16,0.907,41.169
+december,1.2.0,layer split,cache off,8,8,B01,0,0.000,25,1.406,39.071
+december,1.2.0,layer split,cache off,8,8,B02,0,0.000,25,1.449,39.590
+december,1.2.0,layer split,cache off,8,8,B03,0,0.000,25,1.386,39.041
+december,1.2.0,layer split,both off,8,1,B01,0,0.000,0,0.000,56.004
+december,1.2.0,layer split,both off,8,1,B02,0,0.000,0,0.000,56.720
+december,1.2.0,layer split,both off,8,1,B03,0,0.000,0,0.000,55.954
+december,1.2.0,layer split,both off,8,4,B01,0,0.000,0,0.000,39.690
+december,1.2.0,layer split,both off,8,4,B02,0,0.000,0,0.000,40.125
+december,1.2.0,layer split,both off,8,4,B03,0,0.000,0,0.000,39.346
+december,1.2.0,layer split,both off,8,8,B01,0,0.000,0,0.000,36.464
+december,1.2.0,layer split,both off,8,8,B02,0,0.000,0,0.000,37.312
+december,1.2.0,layer split,both off,8,8,B03,0,0.000,0,0.000,36.437
+december,1.2.0,tensor split,default,8,1,B01,8,1.637,8,1.340,44.194
+december,1.2.0,tensor split,default,8,1,B02,8,1.633,8,1.336,44.186
+december,1.2.0,tensor split,default,8,1,B03,8,1.364,8,1.157,44.425
+december,1.2.0,tensor split,default,8,4,B01,16,3.845,16,2.750,36.304
+december,1.2.0,tensor split,default,8,4,B02,16,3.836,16,2.730,36.318
+december,1.2.0,tensor split,default,8,4,B03,16,3.336,16,2.336,36.584
+december,1.2.0,tensor split,default,8,8,B01,24,7.707,25,4.266,41.574
+december,1.2.0,tensor split,default,8,8,B02,24,7.841,27,4.655,42.350
+december,1.2.0,tensor split,default,8,8,B03,24,6.859,25,3.616,41.779
+december,1.2.0,tensor split,default,4,1,B01,8,1.638,8,1.338,44.170
+december,1.2.0,tensor split,default,4,1,B02,8,1.833,8,1.508,44.511
+december,1.2.0,tensor split,default,4,1,B03,8,1.369,8,1.150,44.506
+december,1.2.0,tensor split,default,4,4,B01,16,3.874,16,2.752,36.358
+december,1.2.0,tensor split,default,4,4,B02,16,4.257,16,3.066,37.082
+december,1.2.0,tensor split,default,4,4,B03,16,3.326,16,2.329,36.596
+december,1.2.0,tensor split,default,4,8,B01,24,7.646,24,4.097,56.365
+december,1.2.0,tensor split,default,4,8,B02,24,8.187,24,4.588,57.515
+december,1.2.0,tensor split,default,4,8,B03,24,6.681,24,3.507,56.634
+december,1.2.0,tensor split,cache off,8,1,B01,0,0.000,8,1.350,42.672
+december,1.2.0,tensor split,cache off,8,1,B02,0,0.000,8,1.345,42.607
+december,1.2.0,tensor split,cache off,8,1,B03,0,0.000,8,1.135,42.101
+december,1.2.0,tensor split,cache off,8,4,B01,0,0.000,16,2.669,33.732
+december,1.2.0,tensor split,cache off,8,4,B02,0,0.000,16,2.694,33.768
+december,1.2.0,tensor split,cache off,8,4,B03,0,0.000,16,2.257,34.229
+december,1.2.0,tensor split,cache off,8,8,B01,0,0.000,25,4.232,35.469
+december,1.2.0,tensor split,cache off,8,8,B02,0,0.000,25,4.228,35.459
+december,1.2.0,tensor split,cache off,8,8,B03,0,0.000,25,3.589,36.298
+december,1.2.0,tensor split,both off,8,1,B01,0,0.000,0,0.000,40.832
+december,1.2.0,tensor split,both off,8,1,B02,0,0.000,0,0.000,40.856
+december,1.2.0,tensor split,both off,8,1,B03,0,0.000,0,0.000,40.150
+december,1.2.0,tensor split,both off,8,4,B01,0,0.000,0,0.000,29.931
+december,1.2.0,tensor split,both off,8,4,B02,0,0.000,0,0.000,30.075
+december,1.2.0,tensor split,both off,8,4,B03,0,0.000,0,0.000,29.423
+december,1.2.0,tensor split,both off,8,8,B01,0,0.000,0,0.000,29.504
+december,1.2.0,tensor split,both off,8,8,B02,0,0.000,0,0.000,29.805
+december,1.2.0,tensor split,both off,8,8,B03,0,0.000,0,0.000,28.872
+december-0.6.0,0.6.0,layer split,default,8,1,B01,8,1.361,8,0.616,63.049
+december-0.6.0,0.6.0,layer split,default,8,1,B02,8,1.349,8,0.632,63.025
+december-0.6.0,0.6.0,layer split,default,8,1,B03,8,1.345,8,0.628,62.924
+december-0.6.0,0.6.0,layer split,default,8,4,B01,16,2.773,16,1.240,51.426
+december-0.6.0,0.6.0,layer split,default,8,4,B02,16,2.847,16,1.272,51.510
+december-0.6.0,0.6.0,layer split,default,8,4,B03,16,2.832,16,1.261,51.423
+december-0.6.0,0.6.0,layer split,default,8,8,B01,24,4.912,25,1.913,72.576
+december-0.6.0,0.6.0,layer split,default,8,8,B02,24,4.969,27,2.129,73.393
+december-0.6.0,0.6.0,layer split,default,8,8,B03,24,4.940,27,2.108,73.215
+december-0.6.0,0.6.0,layer split,both off,8,1,B01,0,0.000,0,0.000,60.217
+december-0.6.0,0.6.0,layer split,both off,8,1,B02,0,0.000,0,0.000,60.168
+december-0.6.0,0.6.0,layer split,both off,8,1,B03,0,0.000,0,0.000,60.191
+december-0.6.0,0.6.0,layer split,both off,8,4,B01,0,0.000,0,0.000,47.069
+december-0.6.0,0.6.0,layer split,both off,8,4,B02,0,0.000,0,0.000,47.057
+december-0.6.0,0.6.0,layer split,both off,8,4,B03,0,0.000,0,0.000,47.028
+december-0.6.0,0.6.0,layer split,both off,8,8,B01,0,0.000,0,0.000,64.065
+december-0.6.0,0.6.0,layer split,both off,8,8,B02,0,0.000,0,0.000,63.887
+december-0.6.0,0.6.0,layer split,both off,8,8,B03,0,0.000,0,0.000,63.692
+december-0.6.0,0.6.0,tensor split,default,8,1,B01,8,2.103,8,1.290,48.749
+december-0.6.0,0.6.0,tensor split,default,8,1,B02,8,2.085,8,1.291,48.732
+december-0.6.0,0.6.0,tensor split,default,8,1,B03,8,2.096,8,1.287,48.763
+december-0.6.0,0.6.0,tensor split,default,8,4,B01,16,4.555,16,2.639,44.448
+december-0.6.0,0.6.0,tensor split,default,8,4,B02,16,4.583,16,2.639,44.486
+december-0.6.0,0.6.0,tensor split,default,8,4,B03,16,4.568,16,2.644,44.479
+december-0.6.0,0.6.0,tensor split,default,8,8,B01,24,8.063,25,4.104,59.892
+december-0.6.0,0.6.0,tensor split,default,8,8,B02,24,8.141,26,4.314,60.428
+december-0.6.0,0.6.0,tensor split,default,8,8,B03,24,8.129,27,4.496,60.737
+december-0.6.0,0.6.0,tensor split,both off,8,1,B01,0,0.000,0,0.000,42.753
+december-0.6.0,0.6.0,tensor split,both off,8,1,B02,0,0.000,0,0.000,42.714
+december-0.6.0,0.6.0,tensor split,both off,8,1,B03,0,0.000,0,0.000,42.743
+december-0.6.0,0.6.0,tensor split,both off,8,4,B01,0,0.000,0,0.000,35.196
+december-0.6.0,0.6.0,tensor split,both off,8,4,B02,0,0.000,0,0.000,35.086
+december-0.6.0,0.6.0,tensor split,both off,8,4,B03,0,0.000,0,0.000,35.272
+december-0.6.0,0.6.0,tensor split,both off,8,8,B01,0,0.000,0,0.000,44.640
+december-0.6.0,0.6.0,tensor split,both off,8,8,B02,0,0.000,0,0.000,45.303
+december-0.6.0,0.6.0,tensor split,both off,8,8,B03,0,0.000,0,0.000,44.789
+follow-ups,1.2.0,one card,both off,8,1,B01,0,0.000,0,0.000,55.187
+follow-ups,1.2.0,one card,both off,8,1,B02,0,0.000,0,0.000,55.207
+follow-ups,1.2.0,one card,both off,8,1,B03,0,0.000,0,0.000,55.228
+follow-ups,1.2.0,one card,both off,8,4,B01,0,0.000,0,0.000,40.959
+follow-ups,1.2.0,one card,both off,8,4,B02,0,0.000,0,0.000,40.952
+follow-ups,1.2.0,one card,both off,8,4,B03,0,0.000,0,0.000,40.963
+follow-ups,1.2.0,one card,both off,8,8,B01,0,0.000,0,0.000,39.300
+follow-ups,1.2.0,one card,both off,8,8,B02,0,0.000,0,0.000,39.337
+follow-ups,1.2.0,one card,both off,8,8,B03,0,0.000,0,0.000,39.193
+follow-ups,1.2.0,tensor split,default,8,8,B01,24,4.877,25,3.624,39.859
+follow-ups,1.2.0,tensor split,default,8,8,B02,24,5.485,26,4.454,39.758
+follow-ups,1.2.0,tensor split,default,8,8,B03,24,5.476,25,4.271,39.426
+follow-ups,1.2.0,tensor split,cache off,8,8,B01,0,0.000,25,3.624,37.288
+follow-ups,1.2.0,tensor split,cache off,8,8,B02,0,0.000,25,4.197,35.637
+follow-ups,1.2.0,tensor split,cache off,8,8,B03,0,0.000,25,4.219,35.743
+follow-ups,1.2.0,tensor split,both off,8,8,B01,0,0.000,0,0.000,29.399
+follow-ups,1.2.0,tensor split,both off,8,8,B02,0,0.000,0,0.000,29.510
+follow-ups,1.2.0,tensor split,both off,8,8,B03,0,0.000,0,0.000,29.770
+two-servers,1.2.0,two servers,default,4,4,B01,16,1.018,16,0.774,46.625
+two-servers,1.2.0,two servers,default,4,4,B02,16,1.028,16,0.772,46.602
+two-servers,1.2.0,two servers,default,4,4,B03,16,1.018,16,0.767,46.611
+two-servers,1.2.0,two servers,both off,4,4,B01,0,0.000,0,0.000,45.440
+two-servers,1.2.0,two servers,both off,4,4,B02,0,0.000,0,0.000,45.433
+two-servers,1.2.0,two servers,both off,4,4,B03,0,0.000,0,0.000,45.461

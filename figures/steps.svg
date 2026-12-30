@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="602" viewBox="0 0 1000 602" role="img" aria-labelledby="title desc">
+<title id="title">Throughput and time per answer with eight clients, step by step</title><desc id="desc">Qwen3.6-27B with tensor split and eight clients. Throughput rises from 79.5 tokens per second with llama.cpp 0.6.0 and default settings to 163.3 with version 1.2.0 and both copies off. The time per complete answer falls from 20.1 to 9.8 seconds.</desc>
+<rect width="1000" height="602" fill="#ffffff"/>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<text x="40.0" y="58.0" font-size="35" fill="#191919" font-weight="600" text-anchor="start">Throughput with eight clients: from 80 to 163 tokens/s</text>
+<text x="40.0" y="96.0" font-size="23" fill="#5f5f5f" font-weight="400" text-anchor="start">Qwen3.6-27B, tensor split on two Radeon AI PRO R9700 GPUs.</text>
+<text x="40.0" y="126.0" font-size="23" fill="#5f5f5f" font-weight="400" text-anchor="start">Output tokens per second of all clients together. Every answer has 200 tokens.</text>
+<text x="40.0" y="172.0" font-size="24" fill="#191919" font-weight="600" text-anchor="start">llama.cpp 0.6.0</text>
+<line x1="235.00" y1="184.00" x2="235.00" y2="280.00" stroke="#c2c2c2" stroke-width="1" stroke-linecap="round"/>
+<text x="40.0" y="213.0" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">default settings</text>
+<rect x="236.00" y="192.00" width="238.61" height="28.00" fill="#6a4ce2" rx="4"/>
+<rect x="236.00" y="192.00" width="6.00" height="28.00" fill="#6a4ce2"/>
+<text x="486.6" y="214.0" font-size="24" fill="#191919" font-weight="600" text-anchor="start">80</text>
+<text x="525.4" y="214.0" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">answer in 20.1 s</text>
+<text x="40.0" y="259.0" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">both copies off</text>
+<rect x="236.00" y="238.00" width="320.65" height="28.00" fill="#008a17" rx="4"/>
+<rect x="236.00" y="238.00" width="6.00" height="28.00" fill="#008a17"/>
+<text x="568.7" y="260.0" font-size="24" fill="#191919" font-weight="600" text-anchor="start">107</text>
+<text x="620.9" y="260.0" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">answer in 14.9 s</text>
+<text x="40.0" y="316.0" font-size="24" fill="#191919" font-weight="600" text-anchor="start">llama.cpp 1.2.0</text>
+<line x1="235.00" y1="328.00" x2="235.00" y2="470.00" stroke="#c2c2c2" stroke-width="1" stroke-linecap="round"/>
+<text x="40.0" y="357.0" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">default settings</text>
+<rect x="236.00" y="336.00" width="343.69" height="28.00" fill="#6a4ce2" rx="4"/>
+<rect x="236.00" y="336.00" width="6.00" height="28.00" fill="#6a4ce2"/>
+<text x="591.7" y="358.0" font-size="24" fill="#191919" font-weight="600" text-anchor="start">115</text>
+<text x="643.9" y="358.0" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">answer in 13.9 s</text>
+<text x="40.0" y="403.0" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">cache off</text>
+<rect x="236.00" y="382.00" width="402.94" height="28.00" fill="#66b873" rx="4"/>
+<rect x="236.00" y="382.00" width="6.00" height="28.00" fill="#66b873"/>
+<text x="650.9" y="404.0" font-size="24" fill="#191919" font-weight="600" text-anchor="start">134</text>
+<text x="703.1" y="404.0" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">answer in 11.9 s</text>
+<text x="40.0" y="449.0" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">both copies off</text>
+<rect x="236.00" y="428.00" width="489.98" height="28.00" fill="#008a17" rx="4"/>
+<rect x="236.00" y="428.00" width="6.00" height="28.00" fill="#008a17"/>
+<text x="738.0" y="450.0" font-size="24" fill="#191919" font-weight="600" text-anchor="start">163</text>
+<text x="790.2" y="450.0" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">answer in 9.8 s</text>
+<text x="40.0" y="508.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="start">By default, llama-server copies model states to system memory while the GPUs wait.</text>
+<text x="40.0" y="536.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="start">Cache off: --cache-ram 0. Both copies off: --cache-ram 0 --ctx-checkpoints 0.</text>
+<text x="40.0" y="564.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="start">Mean of three blocks. All values were measured on the same day in December.</text>
+</g></svg>

@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1080" viewBox="0 0 1000 1080" role="img" aria-labelledby="title desc">
+<title id="title">Throughput and time per answer by number of clients</title><desc id="desc">Qwen3.6-27B with one, four and eight clients. 0.6.0, default settings: 33, 72, 80 output tokens per second, a complete answer after 6.1, 11.1, 20.1 seconds. 1.2.0, default settings: 36, 88, 115 output tokens per second, a complete answer after 5.5, 9.0, 13.9 seconds. 1.2.0, both copies off: 39, 107, 163 output tokens per second, a complete answer after 5.1, 7.5, 9.8 seconds. one GPU, both copies off: 29, 78, 122 output tokens per second, a complete answer after 6.9, 10.2, 13.1 seconds.</desc>
+<rect width="1000" height="1080" fill="#ffffff"/>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<text x="40.0" y="58.0" font-size="35" fill="#191919" font-weight="600" text-anchor="start">Throughput: +20% with one client, +105% with eight</text>
+<text x="40.0" y="96.0" font-size="23" fill="#5f5f5f" font-weight="400" text-anchor="start">Qwen3.6-27B, tensor split on two GPUs or one GPU alone. Every answer has 200 tokens.</text>
+<text x="40.0" y="126.0" font-size="23" fill="#5f5f5f" font-weight="400" text-anchor="start">Gain from llama.cpp 0.6.0 (default settings) to 1.2.0 (both copies off).</text>
+<text x="40.0" y="186.0" font-size="24" fill="#191919" font-weight="600" text-anchor="start">Output tokens per second, all clients together</text>
+<line x1="92.00" y1="508.00" x2="600.00" y2="508.00" stroke="#c2c2c2" stroke-width="1" stroke-linecap="round"/>
+<text x="78.0" y="516.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="end">0</text>
+<line x1="92.00" y1="424.57" x2="600.00" y2="424.57" stroke="#e7e7e7" stroke-width="1" stroke-linecap="round"/>
+<text x="78.0" y="432.6" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="end">50</text>
+<line x1="92.00" y1="341.14" x2="600.00" y2="341.14" stroke="#e7e7e7" stroke-width="1" stroke-linecap="round"/>
+<text x="78.0" y="349.1" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="end">100</text>
+<line x1="92.00" y1="257.71" x2="600.00" y2="257.71" stroke="#e7e7e7" stroke-width="1" stroke-linecap="round"/>
+<text x="78.0" y="265.7" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="end">150</text>
+<text x="116.0" y="540.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">1 client</text>
+<text x="313.1" y="540.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">4 clients</text>
+<text x="576.0" y="540.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">8 clients</text>
+<line x1="116.00" y1="453.23" x2="313.14" y2="387.93" stroke="#8c8c8c" stroke-width="4" stroke-linecap="round"/>
+<line x1="313.14" y1="387.93" x2="576.00" y2="375.29" stroke="#8c8c8c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="116.00" cy="453.23" r="9" fill="#8c8c8c" stroke="#ffffff" stroke-width="3"/>
+<circle cx="313.14" cy="387.93" r="9" fill="#8c8c8c" stroke="#ffffff" stroke-width="3"/>
+<circle cx="576.00" cy="375.29" r="9" fill="#8c8c8c" stroke="#ffffff" stroke-width="3"/>
+<line x1="116.00" y1="447.69" x2="313.14" y2="361.32" stroke="#6a4ce2" stroke-width="4" stroke-linecap="round"/>
+<line x1="313.14" y1="361.32" x2="576.00" y2="316.84" stroke="#6a4ce2" stroke-width="4" stroke-linecap="round"/>
+<circle cx="116.00" cy="447.69" r="9" fill="#6a4ce2" stroke="#ffffff" stroke-width="3"/>
+<circle cx="313.14" cy="361.32" r="9" fill="#6a4ce2" stroke="#ffffff" stroke-width="3"/>
+<circle cx="576.00" cy="316.84" r="9" fill="#6a4ce2" stroke="#ffffff" stroke-width="3"/>
+<line x1="116.00" y1="442.26" x2="313.14" y2="328.87" stroke="#008a17" stroke-width="4" stroke-linecap="round"/>
+<line x1="313.14" y1="328.87" x2="576.00" y2="235.48" stroke="#008a17" stroke-width="4" stroke-linecap="round"/>
+<circle cx="116.00" cy="442.26" r="9" fill="#008a17" stroke="#ffffff" stroke-width="3"/>
+<circle cx="313.14" cy="328.87" r="9" fill="#008a17" stroke="#ffffff" stroke-width="3"/>
+<circle cx="576.00" cy="235.48" r="9" fill="#008a17" stroke="#ffffff" stroke-width="3"/>
+<line x1="116.00" y1="459.64" x2="313.14" y2="377.64" stroke="#008a17" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 9"/>
+<line x1="313.14" y1="377.64" x2="576.00" y2="304.08" stroke="#008a17" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 9"/>
+<circle cx="116.00" cy="459.64" r="9" fill="#008a17" stroke="#ffffff" stroke-width="3"/>
+<circle cx="116.00" cy="459.64" r="4.5" fill="#ffffff"/>
+<circle cx="313.14" cy="377.64" r="9" fill="#008a17" stroke="#ffffff" stroke-width="3"/>
+<circle cx="313.14" cy="377.64" r="4.5" fill="#ffffff"/>
+<circle cx="576.00" cy="304.08" r="9" fill="#008a17" stroke="#ffffff" stroke-width="3"/>
+<circle cx="576.00" cy="304.08" r="4.5" fill="#ffffff"/>
+<text x="624.0" y="243.5" font-size="24" fill="#191919" font-weight="600" text-anchor="start">163</text>
+<text x="680.0" y="243.5" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">1.2.0, both copies off</text>
+<text x="624.0" y="312.1" font-size="24" fill="#191919" font-weight="600" text-anchor="start">122</text>
+<text x="680.0" y="312.1" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">one GPU, both copies off</text>
+<line x1="590.00" y1="316.84" x2="616.00" y2="336.08" stroke="#c2c2c2" stroke-width="1.5" stroke-linecap="round"/>
+<text x="624.0" y="344.1" font-size="24" fill="#191919" font-weight="600" text-anchor="start">115</text>
+<text x="680.0" y="344.1" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">1.2.0, default settings</text>
+<text x="624.0" y="383.3" font-size="24" fill="#191919" font-weight="600" text-anchor="start">80</text>
+<text x="680.0" y="383.3" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">0.6.0, default settings</text>
+<text x="40.0" y="590.0" font-size="24" fill="#191919" font-weight="600" text-anchor="start">Seconds until one answer is complete</text>
+<line x1="92.00" y1="912.00" x2="600.00" y2="912.00" stroke="#c2c2c2" stroke-width="1" stroke-linecap="round"/>
+<text x="78.0" y="920.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="end">0</text>
+<line x1="92.00" y1="842.48" x2="600.00" y2="842.48" stroke="#e7e7e7" stroke-width="1" stroke-linecap="round"/>
+<text x="78.0" y="850.5" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="end">5</text>
+<line x1="92.00" y1="772.95" x2="600.00" y2="772.95" stroke="#e7e7e7" stroke-width="1" stroke-linecap="round"/>
+<text x="78.0" y="781.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="end">10</text>
+<line x1="92.00" y1="703.43" x2="600.00" y2="703.43" stroke="#e7e7e7" stroke-width="1" stroke-linecap="round"/>
+<text x="78.0" y="711.4" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="end">15</text>
+<line x1="92.00" y1="633.90" x2="600.00" y2="633.90" stroke="#e7e7e7" stroke-width="1" stroke-linecap="round"/>
+<text x="78.0" y="641.9" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="end">20</text>
+<text x="116.0" y="944.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">1 client</text>
+<text x="313.1" y="944.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">4 clients</text>
+<text x="576.0" y="944.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">8 clients</text>
+<line x1="116.00" y1="827.25" x2="313.14" y2="758.01" stroke="#8c8c8c" stroke-width="4" stroke-linecap="round"/>
+<line x1="313.14" y1="758.01" x2="576.00" y2="632.41" stroke="#8c8c8c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="116.00" cy="827.25" r="9" fill="#8c8c8c" stroke="#ffffff" stroke-width="3"/>
+<circle cx="313.14" cy="758.01" r="9" fill="#8c8c8c" stroke="#ffffff" stroke-width="3"/>
+<circle cx="576.00" cy="632.41" r="9" fill="#8c8c8c" stroke="#ffffff" stroke-width="3"/>
+<line x1="116.00" y1="835.06" x2="313.14" y2="786.67" stroke="#6a4ce2" stroke-width="4" stroke-linecap="round"/>
+<line x1="313.14" y1="786.67" x2="576.00" y2="718.20" stroke="#6a4ce2" stroke-width="4" stroke-linecap="round"/>
+<circle cx="116.00" cy="835.06" r="9" fill="#6a4ce2" stroke="#ffffff" stroke-width="3"/>
+<circle cx="313.14" cy="786.67" r="9" fill="#6a4ce2" stroke="#ffffff" stroke-width="3"/>
+<circle cx="576.00" cy="718.20" r="9" fill="#6a4ce2" stroke="#ffffff" stroke-width="3"/>
+<line x1="116.00" y1="841.40" x2="313.14" y2="808.38" stroke="#008a17" stroke-width="4" stroke-linecap="round"/>
+<line x1="313.14" y1="808.38" x2="576.00" y2="776.09" stroke="#008a17" stroke-width="4" stroke-linecap="round"/>
+<circle cx="116.00" cy="841.40" r="9" fill="#008a17" stroke="#ffffff" stroke-width="3"/>
+<circle cx="313.14" cy="808.38" r="9" fill="#008a17" stroke="#ffffff" stroke-width="3"/>
+<circle cx="576.00" cy="776.09" r="9" fill="#008a17" stroke="#ffffff" stroke-width="3"/>
+<line x1="116.00" y1="816.03" x2="313.14" y2="769.62" stroke="#008a17" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 9"/>
+<line x1="313.14" y1="769.62" x2="576.00" y2="730.14" stroke="#008a17" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 9"/>
+<circle cx="116.00" cy="816.03" r="9" fill="#008a17" stroke="#ffffff" stroke-width="3"/>
+<circle cx="116.00" cy="816.03" r="4.5" fill="#ffffff"/>
+<circle cx="313.14" cy="769.62" r="9" fill="#008a17" stroke="#ffffff" stroke-width="3"/>
+<circle cx="313.14" cy="769.62" r="4.5" fill="#ffffff"/>
+<circle cx="576.00" cy="730.14" r="9" fill="#008a17" stroke="#ffffff" stroke-width="3"/>
+<circle cx="576.00" cy="730.14" r="4.5" fill="#ffffff"/>
+<text x="624.0" y="640.4" font-size="24" fill="#191919" font-weight="600" text-anchor="start">20.1 s</text>
+<text x="710.0" y="640.4" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">0.6.0, default settings</text>
+<text x="624.0" y="726.2" font-size="24" fill="#191919" font-weight="600" text-anchor="start">13.9 s</text>
+<text x="710.0" y="726.2" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">1.2.0, default settings</text>
+<line x1="590.00" y1="730.14" x2="616.00" y2="750.20" stroke="#c2c2c2" stroke-width="1.5" stroke-linecap="round"/>
+<text x="624.0" y="758.2" font-size="24" fill="#191919" font-weight="600" text-anchor="start">13.1 s</text>
+<text x="710.0" y="758.2" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">one GPU, both copies off</text>
+<line x1="590.00" y1="776.09" x2="616.00" y2="782.20" stroke="#c2c2c2" stroke-width="1.5" stroke-linecap="round"/>
+<text x="624.0" y="790.2" font-size="24" fill="#191919" font-weight="600" text-anchor="start">9.8 s</text>
+<text x="710.0" y="790.2" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">1.2.0, both copies off</text>
+<text x="40.0" y="994.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="start">By default, llama-server copies model states to system memory while the GPUs wait.</text>
+<text x="40.0" y="1022.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="start">Both copies off: --cache-ram 0 --ctx-checkpoints 0.</text>
+<text x="40.0" y="1050.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="start">Mean of three blocks. Completion time is the median within each block.</text>
+</g></svg>

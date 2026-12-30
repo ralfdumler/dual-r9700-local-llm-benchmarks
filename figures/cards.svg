@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="724" viewBox="0 0 1000 724" role="img" aria-labelledby="title desc">
+<title id="title">Throughput with four clients on one GPU, on two GPUs and on two servers</title><desc id="desc">Qwen3.6-27B with llama.cpp 1.2.0 and four clients, output tokens per second. One GPU: 74 with default settings and 78 with both copies off. Two GPUs, layer split: 77 with default settings and 81 with both copies off. Two GPUs, tensor split: 88 with default settings and 107 with both copies off. Two servers, one GPU each: 69 with default settings and 70 with both copies off.</desc>
+<rect width="1000" height="724" fill="#ffffff"/>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<text x="40.0" y="58.0" font-size="35" fill="#191919" font-weight="600" text-anchor="start">One GPU, two GPUs or two servers</text>
+<text x="40.0" y="96.0" font-size="23" fill="#5f5f5f" font-weight="400" text-anchor="start">Qwen3.6-27B, llama.cpp 1.2.0, four clients at once. Every answer has 200 tokens.</text>
+<text x="40.0" y="126.0" font-size="23" fill="#5f5f5f" font-weight="400" text-anchor="start">Output tokens per second of all clients together.</text>
+<rect x="40.00" y="153.00" width="20.00" height="20.00" fill="#6a4ce2" rx="4"/>
+<text x="68.0" y="170.0" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">default settings</text>
+<rect x="271.60" y="153.00" width="20.00" height="20.00" fill="#008a17" rx="4"/>
+<text x="299.6" y="170.0" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">both copies off</text>
+<line x1="225.00" y1="200.00" x2="225.00" y2="568.00" stroke="#c2c2c2" stroke-width="1" stroke-linecap="round"/>
+<text x="40.0" y="247.0" font-size="23" fill="#191919" font-weight="400" text-anchor="start">One GPU</text>
+<text x="40.0" y="261.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="start"></text>
+<rect x="226.00" y="204.00" width="331.34" height="30.00" fill="#6a4ce2" rx="4"/>
+<rect x="226.00" y="204.00" width="6.00" height="30.00" fill="#6a4ce2"/>
+<text x="569.3" y="227.0" font-size="24" fill="#191919" font-weight="600" text-anchor="start">74</text>
+<text x="608.1" y="227.0" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">answer in 10.8 s</text>
+<rect x="226.00" y="240.00" width="349.32" height="30.00" fill="#008a17" rx="4"/>
+<rect x="226.00" y="240.00" width="6.00" height="30.00" fill="#008a17"/>
+<text x="587.3" y="263.0" font-size="24" fill="#191919" font-weight="600" text-anchor="start">78</text>
+<text x="626.1" y="263.0" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">answer in 10.2 s</text>
+<text x="40.0" y="332.0" font-size="23" fill="#191919" font-weight="400" text-anchor="start">Two GPUs</text>
+<text x="40.0" y="359.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="start">layer split</text>
+<rect x="226.00" y="302.00" width="342.95" height="30.00" fill="#6a4ce2" rx="4"/>
+<rect x="226.00" y="302.00" width="6.00" height="30.00" fill="#6a4ce2"/>
+<text x="581.0" y="325.0" font-size="24" fill="#191919" font-weight="600" text-anchor="start">77</text>
+<text x="619.8" y="325.0" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">answer in 10.4 s</text>
+<rect x="226.00" y="338.00" width="360.22" height="30.00" fill="#008a17" rx="4"/>
+<rect x="226.00" y="338.00" width="6.00" height="30.00" fill="#008a17"/>
+<text x="598.2" y="361.0" font-size="24" fill="#191919" font-weight="600" text-anchor="start">81</text>
+<text x="637.0" y="361.0" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">answer in 10.0 s</text>
+<text x="40.0" y="430.0" font-size="23" fill="#191919" font-weight="400" text-anchor="start">Two GPUs</text>
+<text x="40.0" y="457.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="start">tensor split</text>
+<rect x="226.00" y="400.00" width="393.04" height="30.00" fill="#6a4ce2" rx="4"/>
+<rect x="226.00" y="400.00" width="6.00" height="30.00" fill="#6a4ce2"/>
+<text x="631.0" y="423.0" font-size="24" fill="#191919" font-weight="600" text-anchor="start">88</text>
+<text x="669.8" y="423.0" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">answer in 9.0 s</text>
+<rect x="226.00" y="436.00" width="480.00" height="30.00" fill="#008a17" rx="4"/>
+<rect x="226.00" y="436.00" width="6.00" height="30.00" fill="#008a17"/>
+<text x="718.0" y="459.0" font-size="24" fill="#191919" font-weight="600" text-anchor="start">107</text>
+<text x="770.2" y="459.0" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">answer in 7.5 s</text>
+<text x="40.0" y="528.0" font-size="23" fill="#191919" font-weight="400" text-anchor="start">Two servers</text>
+<text x="40.0" y="555.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="start">one GPU each</text>
+<rect x="226.00" y="498.00" width="306.94" height="30.00" fill="#6a4ce2" rx="4"/>
+<rect x="226.00" y="498.00" width="6.00" height="30.00" fill="#6a4ce2"/>
+<text x="544.9" y="521.0" font-size="24" fill="#191919" font-weight="600" text-anchor="start">69</text>
+<text x="583.7" y="521.0" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">answer in 11.6 s</text>
+<rect x="226.00" y="534.00" width="314.83" height="30.00" fill="#008a17" rx="4"/>
+<rect x="226.00" y="534.00" width="6.00" height="30.00" fill="#008a17"/>
+<text x="552.8" y="557.0" font-size="24" fill="#191919" font-weight="600" text-anchor="start">70</text>
+<text x="591.6" y="557.0" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">answer in 11.3 s</text>
+<text x="40.0" y="616.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="start">By default, llama-server copies model states to system memory while the GPUs wait.</text>
+<text x="40.0" y="644.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="start">Both copies off: --cache-ram 0 --ctx-checkpoints 0.</text>
+<text x="40.0" y="672.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="start">Two servers: one llama-server per GPU, each with two clients.</text>
+<text x="40.0" y="700.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="start">Mean of three blocks. Completion time is the median within each block.</text>
+</g></svg>

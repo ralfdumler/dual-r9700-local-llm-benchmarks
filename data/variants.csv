@@ -1,0 +1,241 @@
+run,llama_cpp,layout,copies,situation,clients,block,request,sent_s,first_ms,complete_ms,prompt_tokens,read_tokens,reused_tokens,output_tokens
+variants,1.2.0,tensor split,default,shared system prompt,4,B01,1,0.0000,2726.1,8892.8,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B01,2,0.0002,2724.7,8891.4,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B01,3,0.0004,2724.8,8891.5,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B01,4,0.0007,2724.8,8891.6,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B01,5,8.8917,2740.9,8904.0,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B01,6,8.8920,2740.2,8903.2,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B01,7,8.8924,2739.5,8902.5,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B01,8,8.8928,2740.1,8903.1,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B01,9,17.7949,3608.7,9746.5,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B01,10,17.7952,3608.3,9745.8,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B01,11,17.7957,3610.2,9746.4,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B01,12,17.7959,3608.1,9748.6,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B01,13,27.5410,3542.3,9696.1,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B01,14,27.5414,3541.3,9694.9,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B01,15,27.5421,3541.0,9694.7,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B01,16,27.5446,3539.1,9692.8,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B02,1,0.0000,2726.0,8895.4,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B02,2,0.0002,2725.0,8894.4,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B02,3,0.0003,2724.5,8893.9,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B02,4,0.0005,2725.0,8894.5,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B02,5,8.8942,2737.6,8912.5,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B02,6,8.8946,2736.4,8911.3,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B02,7,8.8950,2737.1,8912.1,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B02,8,8.8954,2736.0,8910.9,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B02,9,17.8060,3627.0,9790.5,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B02,10,17.8063,3627.0,9790.5,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B02,11,17.8067,3625.9,9789.4,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B02,12,17.8072,3627.7,9790.2,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B02,13,27.5961,3722.9,9876.8,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B02,14,27.5965,3722.2,9876.1,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B02,15,27.5969,3722.9,9876.8,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B02,16,27.5974,3722.1,9875.9,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B03,1,0.0000,2732.1,8931.4,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B03,2,0.0002,2732.8,8931.9,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B03,3,0.0003,2732.2,8931.4,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B03,4,0.0005,2731.2,8930.5,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B03,5,8.9310,2705.0,8870.9,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B03,6,8.9314,2704.9,8870.9,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B03,7,8.9318,2705.5,8871.3,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B03,8,8.9321,2704.7,8870.5,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B03,9,17.8020,3614.0,9764.1,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B03,10,17.8024,3613.3,9763.3,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B03,11,17.8027,3613.6,9763.7,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B03,12,17.8031,3614.8,9763.7,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B03,13,27.5658,3175.5,9341.1,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B03,14,27.5661,3174.4,9340.1,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B03,15,27.5665,3173.7,9339.4,4115,110,4005,200
+variants,1.2.0,tensor split,default,shared system prompt,4,B03,16,27.5668,3174.1,9339.8,4115,110,4005,200
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B01,1,0.0000,6271.6,40535.4,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B01,2,0.0001,6272.4,40536.1,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B01,3,0.0003,6963.2,40586.7,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B01,4,0.0005,6271.5,40535.3,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B01,5,0.0007,6272.1,40535.8,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B01,6,0.0010,6963.3,40586.8,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B01,7,0.0012,6963.4,40586.7,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B01,8,0.0015,6962.5,40585.9,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B01,9,40.5355,6483.8,40779.3,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B01,10,40.5358,6483.1,40778.6,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B01,11,40.5363,6483.8,40779.1,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B01,12,40.5365,6483.3,40778.6,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B01,13,40.5871,7119.9,40779.2,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B01,14,40.5874,7119.9,40779.1,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B01,15,40.5878,7119.9,40779.1,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B01,16,40.5880,7118.6,40778.0,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B02,1,0.0000,6298.1,40613.2,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B02,2,0.0001,6297.1,40612.3,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B02,3,0.0003,6983.7,43370.0,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B02,4,0.0004,6297.2,40612.4,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B02,5,0.0007,6297.8,40612.9,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B02,6,0.0009,6983.8,43370.2,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B02,7,0.0011,6983.3,43369.7,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B02,8,0.0013,6983.8,43370.2,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B02,9,40.6125,3391.0,40407.1,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B02,10,40.6129,3391.0,40407.2,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B02,11,40.6133,3391.4,40407.3,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B02,12,40.6136,3390.8,40406.8,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B02,13,43.3704,4129.1,37731.1,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B02,14,43.3708,4129.0,37731.1,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B02,15,43.3711,4129.0,37731.1,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B02,16,43.3715,4129.0,37731.0,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B03,1,0.0000,6251.7,40464.6,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B03,2,0.0002,6250.8,40463.6,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B03,3,0.0003,6251.0,40464.0,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B03,4,0.0005,6251.7,40464.5,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B03,5,0.0006,6937.8,40516.2,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B03,6,0.0009,6936.3,40515.0,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B03,7,0.0012,6936.4,40515.1,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B03,8,0.0014,6936.6,40515.1,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B03,9,40.4638,6533.7,40851.4,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B03,10,40.4644,6533.5,40851.2,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B03,11,40.4647,6534.0,40851.6,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B03,12,40.4650,6533.3,40850.9,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B03,13,40.5160,7173.7,40851.4,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B03,14,40.5163,7173.7,40851.4,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B03,15,40.5166,7172.7,40850.4,510,510,0,1000
+variants,1.2.0,tensor split,default,"answers of 1,000 tokens",8,B03,16,40.5169,7172.0,40850.1,510,510,0,1000
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B01,1,0.0000,2415.3,8598.6,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B01,2,0.0002,1866.0,8548.0,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B01,3,0.0004,2414.5,8597.9,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B01,4,0.0007,2413.9,8597.5,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B01,5,8.5482,1922.8,8624.1,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B01,6,8.5982,2419.4,8624.5,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B01,7,8.5983,2418.9,8623.9,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B01,8,8.5986,2419.3,8624.4,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B01,9,17.1723,1924.2,8593.8,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B01,10,17.2223,2424.5,8593.7,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B01,11,17.2227,2424.4,8593.6,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B01,12,17.2231,2424.4,8593.7,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B01,13,25.7662,1931.6,8597.6,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B01,14,25.8160,2426.2,8597.2,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B01,15,25.8164,2426.2,8597.2,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B01,16,25.8168,2425.1,8596.1,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B02,1,0.0000,2425.1,8619.2,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B02,2,0.0002,2425.2,8619.5,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B02,3,0.0003,1872.0,8569.1,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B02,4,0.0005,2425.2,8619.5,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B02,5,8.5695,1917.4,8607.1,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B02,6,8.6193,2409.2,8607.9,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B02,7,8.6197,2409.6,8609.3,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B02,8,8.6201,2408.8,8607.5,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B02,9,17.1767,1928.9,8592.5,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B02,10,17.2272,2426.8,8591.6,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B02,11,17.2276,2426.8,8591.5,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B02,12,17.2291,2425.7,8590.5,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B02,13,25.7692,1928.6,8593.1,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B02,14,25.8188,2426.5,8594.0,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B02,15,25.8192,2425.7,8593.2,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B02,16,25.8196,2425.3,8592.4,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B03,1,0.0000,2425.3,8595.5,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B03,2,0.0002,1875.6,8546.5,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B03,3,0.0024,2423.1,8593.4,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B03,4,0.0027,2423.3,8593.6,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B03,5,8.5468,1904.0,8583.8,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B03,6,8.5955,2397.0,8584.2,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B03,7,8.5959,2398.4,8584.7,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B03,8,8.5963,2396.7,8583.9,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B03,9,17.1306,1925.6,8614.3,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B03,10,17.1798,2423.3,8614.5,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B03,11,17.1802,2423.2,8614.5,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B03,12,17.1806,2423.2,8614.4,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B03,13,25.7449,1923.5,8583.4,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B03,14,25.7944,2418.6,8583.4,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B03,15,25.7948,2417.9,8582.6,4115,110,4005,200
+variants,1.2.0,tensor split,cache off,shared system prompt,4,B03,16,25.7951,2418.3,8583.0,4115,110,4005,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B01,1,0.0000,7361.8,19382.9,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B01,2,0.0002,4349.7,17864.4,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B01,3,0.0005,12073.1,25520.0,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B01,4,0.0007,10417.6,22404.7,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B01,5,17.8647,4540.3,18161.4,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B01,6,19.3829,6137.2,18158.2,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B01,7,22.4054,6167.3,18167.5,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B01,8,25.5205,4707.4,18168.9,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B01,9,36.0261,4546.4,18176.3,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B01,10,37.5411,6148.0,18179.3,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B01,11,40.5729,6172.4,18188.5,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B01,12,43.6895,4713.0,18193.4,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B01,13,54.2024,4558.6,18199.8,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B01,14,55.7204,6162.1,16769.0,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B01,15,58.7615,6181.4,13800.3,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B01,16,61.8830,4714.7,10773.4,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B02,1,0.0000,7338.8,19331.5,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B02,2,0.0002,4333.8,17816.9,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B02,3,0.0004,12029.9,25446.3,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B02,4,0.0006,10383.8,22340.1,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B02,5,17.8172,4523.1,18115.2,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B02,6,19.3316,6114.6,18110.0,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B02,7,22.3407,6148.8,18124.3,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B02,8,25.4467,4693.2,18136.1,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B02,9,35.9324,4532.1,18147.3,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B02,10,37.4417,6140.7,18153.7,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B02,11,40.4650,6172.5,18159.4,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B02,12,43.5828,4708.0,18156.4,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B02,13,54.0798,4544.2,18185.8,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B02,14,55.5954,6143.3,16758.7,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B02,15,58.6244,6169.4,13800.4,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B02,16,61.7392,4711.2,10781.9,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B03,1,0.0000,10425.9,22404.4,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B03,2,0.0002,4362.4,17871.7,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B03,3,0.0003,12076.5,25525.2,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B03,4,0.0006,7369.1,19389.0,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B03,5,17.8719,4532.1,18149.1,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B03,6,19.3896,6135.5,18144.7,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B03,7,22.4044,6169.3,18151.8,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B03,8,25.5256,4698.8,18146.1,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B03,9,36.0211,4534.8,18166.4,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B03,10,37.5344,6137.0,18163.2,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B03,11,40.5562,6171.7,18171.8,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B03,12,43.6718,4710.7,18173.4,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B03,13,54.1875,4540.2,18185.4,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B03,14,55.6976,6147.1,16765.1,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B03,15,58.7281,6178.4,13805.9,4115,4115,0,200
+variants,1.2.0,tensor split,both off,shared system prompt,4,B03,16,61.8452,4712.8,10781.5,4115,4115,0,200
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B01,1,0.0000,734.1,36517.8,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B01,2,0.0002,734.2,36519.7,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B01,3,0.0004,2302.1,36571.7,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B01,4,0.0007,2301.5,36571.1,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B01,5,0.0008,3161.9,37362.6,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B01,6,0.0010,2301.9,36571.6,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B01,7,0.0012,3161.9,37362.7,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B01,8,0.0014,2301.8,36571.4,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B01,9,36.5178,845.2,36496.0,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B01,10,36.5199,844.1,36495.9,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B01,11,36.5719,2307.1,36495.9,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B01,12,36.5722,2306.3,36495.4,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B01,13,36.5726,2306.7,36495.5,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B01,14,36.5728,2306.9,36495.5,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B01,15,37.3635,2338.3,35749.2,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B01,16,37.3639,2338.3,35749.1,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B02,1,0.0000,1094.9,36673.7,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B02,2,0.0001,1094.4,36673.2,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B02,3,0.0003,1095.2,36675.1,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B02,4,0.0005,2663.4,36727.0,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B02,5,0.0007,2662.4,36726.3,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B02,6,0.0009,2661.8,36725.6,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B02,7,0.0011,2662.3,36726.0,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B02,8,0.0014,3117.7,37867.7,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B02,9,36.6734,1194.7,36524.7,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B02,10,36.6738,1194.8,36524.7,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B02,11,36.6754,1193.9,36524.6,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B02,12,36.7266,2655.2,36524.5,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B02,13,36.7270,2655.9,36524.3,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B02,14,36.7272,2655.3,36524.4,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B02,15,36.7275,2655.3,36524.4,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B02,16,37.8691,1979.0,35424.8,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B03,1,0.0000,2664.6,36550.2,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B03,2,0.0001,1094.8,36497.6,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B03,3,0.0002,1094.3,36497.1,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B03,4,0.0004,2663.8,36549.5,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B03,5,0.0005,1094.7,36498.9,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B03,6,0.0008,2664.1,36549.7,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B03,7,0.0011,2664.2,36549.7,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B03,8,0.0012,3121.4,37691.4,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B03,9,36.4974,1194.3,36537.8,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B03,10,36.4978,1194.2,36537.8,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B03,11,36.4995,1193.3,36537.7,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B03,12,36.5499,2657.8,36538.1,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B03,13,36.5502,2658.0,36538.0,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B03,14,36.5506,2658.0,36538.0,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B03,15,36.5509,2658.1,36538.0,510,510,0,1000
+variants,1.2.0,tensor split,both off,"answers of 1,000 tokens",8,B03,16,37.6927,1983.2,35438.2,510,510,0,1000

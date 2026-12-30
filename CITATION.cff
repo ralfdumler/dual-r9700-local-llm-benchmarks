@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these measurements, please cite them as below."
+type: dataset
+title: "Serving two LLMs on two Radeon AI PRO R9700 GPUs with llama.cpp: 3,792 timed requests"
+authors:
+  - given-names: "Ralf"
+    family-names: "Dumler"
+version: 1.0.0
+date-released: 2026-12-30
+license: CC-BY-4.0
+repository-code: "https://github.com/ralfdumler/dual-r9700-local-llm-benchmarks"

@@ -1,0 +1,1114 @@
+run,layout,copies,block,server,seconds,resident_mib,anonymous_mib,shared_mib
+follow-ups,one card,both off,B01,1,0,7544,119,0
+follow-ups,one card,both off,B01,1,5,1667,608,131
+follow-ups,one card,both off,B01,1,10,1667,608,131
+follow-ups,one card,both off,B01,1,15,1670,611,131
+follow-ups,one card,both off,B01,1,20,1673,614,131
+follow-ups,one card,both off,B01,1,25,1676,616,131
+follow-ups,one card,both off,B01,1,30,1678,619,131
+follow-ups,one card,both off,B01,1,35,1681,622,131
+follow-ups,one card,both off,B01,1,40,1684,625,131
+follow-ups,one card,both off,B01,1,45,1684,625,131
+follow-ups,one card,both off,B01,1,50,1687,628,131
+follow-ups,one card,both off,B01,1,55,1690,631,131
+follow-ups,one card,both off,B01,1,61,1690,631,131
+follow-ups,one card,both off,B01,1,66,1690,631,131
+follow-ups,one card,both off,B01,1,71,1690,631,131
+follow-ups,one card,both off,B01,1,76,1691,631,131
+follow-ups,one card,both off,B01,1,81,1691,631,131
+follow-ups,one card,both off,B01,1,86,1691,631,131
+follow-ups,one card,both off,B01,1,91,1701,641,131
+follow-ups,one card,both off,B01,1,96,1701,641,131
+follow-ups,one card,both off,B01,1,101,1704,644,131
+follow-ups,one card,both off,B01,1,106,1704,644,131
+follow-ups,one card,both off,B01,1,111,1705,645,131
+follow-ups,one card,both off,B01,1,116,1705,645,131
+follow-ups,one card,both off,B01,1,120,1705,645,131
+follow-ups,one card,both off,B01,1,125,1705,645,131
+follow-ups,one card,both off,B01,1,130,1705,645,131
+follow-ups,one card,both off,B01,1,135,1705,645,131
+follow-ups,one card,both off,B01,1,140,1706,646,131
+follow-ups,one card,both off,B01,1,145,1709,649,131
+follow-ups,one card,both off,B01,1,150,1709,649,131
+follow-ups,one card,both off,B01,1,155,1709,649,131
+follow-ups,one card,both off,B01,1,160,1710,650,131
+follow-ups,one card,both off,B01,1,165,1710,650,131
+follow-ups,one card,both off,B01,1,170,1710,650,131
+follow-ups,one card,both off,B01,1,175,1710,650,131
+follow-ups,one card,both off,B01,1,181,1710,650,131
+follow-ups,one card,both off,B01,1,186,1710,650,131
+follow-ups,one card,both off,B01,1,191,1710,650,131
+follow-ups,one card,both off,B02,1,0,8930,119,0
+follow-ups,one card,both off,B02,1,5,1665,608,131
+follow-ups,one card,both off,B02,1,10,1665,608,131
+follow-ups,one card,both off,B02,1,15,1668,611,131
+follow-ups,one card,both off,B02,1,20,1671,614,131
+follow-ups,one card,both off,B02,1,25,1676,619,131
+follow-ups,one card,both off,B02,1,30,1676,619,131
+follow-ups,one card,both off,B02,1,35,1679,622,131
+follow-ups,one card,both off,B02,1,40,1682,625,131
+follow-ups,one card,both off,B02,1,45,1685,628,131
+follow-ups,one card,both off,B02,1,50,1685,628,131
+follow-ups,one card,both off,B02,1,55,1688,631,131
+follow-ups,one card,both off,B02,1,60,1688,631,131
+follow-ups,one card,both off,B02,1,66,1688,631,131
+follow-ups,one card,both off,B02,1,71,1688,631,131
+follow-ups,one card,both off,B02,1,76,1688,631,131
+follow-ups,one card,both off,B02,1,81,1688,631,131
+follow-ups,one card,both off,B02,1,86,1688,631,131
+follow-ups,one card,both off,B02,1,91,1698,641,131
+follow-ups,one card,both off,B02,1,96,1698,641,131
+follow-ups,one card,both off,B02,1,101,1701,644,131
+follow-ups,one card,both off,B02,1,106,1701,644,131
+follow-ups,one card,both off,B02,1,111,1702,644,131
+follow-ups,one card,both off,B02,1,116,1702,644,131
+follow-ups,one card,both off,B02,1,121,1702,644,131
+follow-ups,one card,both off,B02,1,125,1702,644,131
+follow-ups,one card,both off,B02,1,130,1702,644,131
+follow-ups,one card,both off,B02,1,135,1702,644,131
+follow-ups,one card,both off,B02,1,140,1703,646,131
+follow-ups,one card,both off,B02,1,145,1706,648,131
+follow-ups,one card,both off,B02,1,150,1706,648,131
+follow-ups,one card,both off,B02,1,155,1706,649,131
+follow-ups,one card,both off,B02,1,160,1706,649,131
+follow-ups,one card,both off,B02,1,165,1706,649,131
+follow-ups,one card,both off,B02,1,170,1706,649,131
+follow-ups,one card,both off,B02,1,175,1706,649,131
+follow-ups,one card,both off,B02,1,180,1706,649,131
+follow-ups,one card,both off,B02,1,186,1706,649,131
+follow-ups,one card,both off,B03,1,0,277,96,0
+follow-ups,one card,both off,B03,1,5,1664,608,131
+follow-ups,one card,both off,B03,1,10,1664,608,131
+follow-ups,one card,both off,B03,1,15,1668,611,131
+follow-ups,one card,both off,B03,1,20,1671,614,131
+follow-ups,one card,both off,B03,1,25,1676,619,131
+follow-ups,one card,both off,B03,1,30,1676,619,131
+follow-ups,one card,both off,B03,1,35,1679,622,131
+follow-ups,one card,both off,B03,1,40,1682,625,131
+follow-ups,one card,both off,B03,1,45,1682,625,131
+follow-ups,one card,both off,B03,1,51,1685,628,131
+follow-ups,one card,both off,B03,1,56,1688,631,131
+follow-ups,one card,both off,B03,1,61,1688,631,131
+follow-ups,one card,both off,B03,1,66,1688,631,131
+follow-ups,one card,both off,B03,1,71,1688,631,131
+follow-ups,one card,both off,B03,1,76,1688,631,131
+follow-ups,one card,both off,B03,1,81,1688,631,131
+follow-ups,one card,both off,B03,1,86,1688,631,131
+follow-ups,one card,both off,B03,1,91,1698,641,131
+follow-ups,one card,both off,B03,1,96,1698,641,131
+follow-ups,one card,both off,B03,1,100,1701,644,131
+follow-ups,one card,both off,B03,1,105,1701,644,131
+follow-ups,one card,both off,B03,1,110,1702,644,131
+follow-ups,one card,both off,B03,1,115,1702,644,131
+follow-ups,one card,both off,B03,1,120,1702,644,131
+follow-ups,one card,both off,B03,1,125,1702,644,131
+follow-ups,one card,both off,B03,1,130,1702,644,131
+follow-ups,one card,both off,B03,1,135,1702,644,131
+follow-ups,one card,both off,B03,1,140,1703,646,131
+follow-ups,one card,both off,B03,1,145,1706,648,131
+follow-ups,one card,both off,B03,1,151,1706,648,131
+follow-ups,one card,both off,B03,1,156,1706,648,131
+follow-ups,one card,both off,B03,1,161,1706,648,131
+follow-ups,one card,both off,B03,1,166,1706,649,131
+follow-ups,one card,both off,B03,1,171,1706,649,131
+follow-ups,one card,both off,B03,1,176,1706,649,131
+follow-ups,one card,both off,B03,1,181,1706,649,131
+follow-ups,one card,both off,B03,1,186,1706,649,131
+follow-ups,tensor split,default,B01,1,0,7608,119,0
+follow-ups,tensor split,default,B01,1,5,2007,806,279
+follow-ups,tensor split,default,B01,1,10,2362,1118,301
+follow-ups,tensor split,default,B01,1,15,2710,1466,301
+follow-ups,tensor split,default,B01,1,20,3056,1812,301
+follow-ups,tensor split,default,B01,1,25,4003,2759,301
+follow-ups,tensor split,default,B01,1,30,4622,3378,301
+follow-ups,tensor split,default,B01,1,35,5521,4277,301
+follow-ups,tensor split,default,B01,1,40,7099,5855,301
+follow-ups,tensor split,default,B01,1,45,7523,6279,301
+follow-ups,tensor split,default,B01,1,50,8609,7365,301
+follow-ups,tensor split,default,B01,1,55,10272,9028,301
+follow-ups,tensor split,default,B01,1,61,10272,9028,301
+follow-ups,tensor split,default,B01,1,66,10704,9460,301
+follow-ups,tensor split,default,B01,1,71,11303,10059,301
+follow-ups,tensor split,default,B01,1,76,10617,9373,301
+follow-ups,tensor split,default,B01,1,81,10558,9314,301
+follow-ups,tensor split,default,B01,1,86,10857,9613,301
+follow-ups,tensor split,default,B01,1,91,11157,9913,301
+follow-ups,tensor split,default,B01,1,96,10134,8890,301
+follow-ups,tensor split,default,B01,1,101,10496,9252,301
+follow-ups,tensor split,default,B01,1,106,10945,9701,301
+follow-ups,tensor split,default,B01,1,111,11394,10150,301
+follow-ups,tensor split,default,B01,1,116,10241,8997,301
+follow-ups,tensor split,default,B01,1,120,10540,9296,301
+follow-ups,tensor split,default,B01,1,125,10841,9597,301
+follow-ups,tensor split,default,B01,1,130,9847,8603,301
+follow-ups,tensor split,default,B01,1,135,10650,9406,301
+follow-ups,tensor split,default,B01,1,140,12332,11088,301
+follow-ups,tensor split,default,B01,1,145,12596,11351,301
+follow-ups,tensor split,default,B01,1,150,12990,11746,301
+follow-ups,tensor split,default,B01,1,155,14454,13210,301
+follow-ups,tensor split,default,B01,1,160,14454,13210,301
+follow-ups,tensor split,default,B01,1,165,12545,11301,301
+follow-ups,tensor split,default,B01,1,170,15156,13912,301
+follow-ups,tensor split,default,B01,1,175,15156,13912,301
+follow-ups,tensor split,default,B01,1,181,12045,10801,301
+follow-ups,tensor split,default,B01,1,186,9851,8607,301
+follow-ups,tensor split,default,B01,1,191,10899,9655,301
+follow-ups,tensor split,default,B01,1,196,12245,11001,301
+follow-ups,tensor split,default,B01,1,201,12245,11001,301
+follow-ups,tensor split,default,B01,1,206,11843,10596,303
+follow-ups,tensor split,default,B01,1,211,10433,9186,303
+follow-ups,tensor split,default,B01,1,216,11782,10535,303
+follow-ups,tensor split,default,B01,1,221,11782,10535,303
+follow-ups,tensor split,default,B01,1,226,11973,10726,303
+follow-ups,tensor split,default,B01,1,231,13914,12668,303
+follow-ups,tensor split,default,B01,1,236,13914,12668,303
+follow-ups,tensor split,default,B01,1,240,13460,12213,303
+follow-ups,tensor split,default,B01,1,245,14082,12835,303
+follow-ups,tensor split,default,B01,1,250,15290,14043,303
+follow-ups,tensor split,default,B01,1,255,13998,12752,303
+follow-ups,tensor split,default,B01,1,260,9590,8343,303
+follow-ups,tensor split,default,B01,1,265,10787,9540,303
+follow-ups,tensor split,default,B01,1,270,12001,10754,303
+follow-ups,tensor split,default,B01,1,275,12001,10754,303
+follow-ups,tensor split,default,B01,1,280,11285,10038,303
+follow-ups,tensor split,default,B01,1,285,13674,12428,303
+follow-ups,tensor split,default,B01,1,290,13674,12428,303
+follow-ups,tensor split,default,B01,1,296,13225,11978,303
+follow-ups,tensor split,default,B01,1,301,13507,12260,303
+follow-ups,tensor split,default,B01,1,306,13689,12442,303
+follow-ups,tensor split,default,B02,1,0,111,7,0
+follow-ups,tensor split,default,B02,1,5,1909,710,279
+follow-ups,tensor split,default,B02,1,10,2360,1118,301
+follow-ups,tensor split,default,B02,1,15,2707,1466,301
+follow-ups,tensor split,default,B02,1,20,3054,1812,301
+follow-ups,tensor split,default,B02,1,25,4000,2759,301
+follow-ups,tensor split,default,B02,1,30,4619,3377,301
+follow-ups,tensor split,default,B02,1,35,5754,4513,301
+follow-ups,tensor split,default,B02,1,40,7517,6276,301
+follow-ups,tensor split,default,B02,1,45,7520,6279,301
+follow-ups,tensor split,default,B02,1,50,9159,7917,301
+follow-ups,tensor split,default,B02,1,56,10419,9177,301
+follow-ups,tensor split,default,B02,1,61,10687,9445,301
+follow-ups,tensor split,default,B02,1,66,10851,9610,301
+follow-ups,tensor split,default,B02,1,71,11450,10208,301
+follow-ups,tensor split,default,B02,1,76,10470,9228,301
+follow-ups,tensor split,default,B02,1,81,10704,9463,301
+follow-ups,tensor split,default,B02,1,86,11004,9763,301
+follow-ups,tensor split,default,B02,1,91,11304,10062,301
+follow-ups,tensor split,default,B02,1,96,10534,9293,301
+follow-ups,tensor split,default,B02,1,101,10642,9401,301
+follow-ups,tensor split,default,B02,1,106,11091,9850,301
+follow-ups,tensor split,default,B02,1,111,11541,10299,301
+follow-ups,tensor split,default,B02,1,116,10388,9146,301
+follow-ups,tensor split,default,B02,1,121,10690,9448,301
+follow-ups,tensor split,default,B02,1,126,10990,9749,301
+follow-ups,tensor split,default,B02,1,130,10392,9151,301
+follow-ups,tensor split,default,B02,1,135,11232,9990,301
+follow-ups,tensor split,default,B02,1,140,12595,11354,301
+follow-ups,tensor split,default,B02,1,145,12595,11354,301
+follow-ups,tensor split,default,B02,1,150,11851,10609,301
+follow-ups,tensor split,default,B02,1,155,14454,13213,301
+follow-ups,tensor split,default,B02,1,160,14454,13213,301
+follow-ups,tensor split,default,B02,1,165,11641,10399,301
+follow-ups,tensor split,default,B02,1,170,14051,12809,301
+follow-ups,tensor split,default,B02,1,175,14051,12809,301
+follow-ups,tensor split,default,B02,1,180,12236,10995,301
+follow-ups,tensor split,default,B02,1,185,9834,8593,301
+follow-ups,tensor split,default,B02,1,190,11114,9872,301
+follow-ups,tensor split,default,B02,1,195,12245,11004,301
+follow-ups,tensor split,default,B02,1,201,12472,11230,301
+follow-ups,tensor split,default,B02,1,206,10577,9333,303
+follow-ups,tensor split,default,B02,1,211,10865,9620,303
+follow-ups,tensor split,default,B02,1,216,11777,10532,303
+follow-ups,tensor split,default,B02,1,221,10822,9578,303
+follow-ups,tensor split,default,B02,1,226,12639,11395,303
+follow-ups,tensor split,default,B02,1,231,13909,12665,303
+follow-ups,tensor split,default,B02,1,236,13099,11855,303
+follow-ups,tensor split,default,B02,1,241,13622,12378,303
+follow-ups,tensor split,default,B02,1,246,15282,14038,303
+follow-ups,tensor split,default,B02,1,251,15285,14041,303
+follow-ups,tensor split,default,B02,1,256,10615,9371,303
+follow-ups,tensor split,default,B02,1,260,10025,8780,303
+follow-ups,tensor split,default,B02,1,265,11239,9995,303
+follow-ups,tensor split,default,B02,1,270,11998,10754,303
+follow-ups,tensor split,default,B02,1,275,11766,10522,303
+follow-ups,tensor split,default,B02,1,280,12342,11098,303
+follow-ups,tensor split,default,B02,1,285,13672,12428,303
+follow-ups,tensor split,default,B02,1,290,12381,11137,303
+follow-ups,tensor split,default,B02,1,295,11798,10554,303
+follow-ups,tensor split,default,B02,1,300,13687,12442,303
+follow-ups,tensor split,default,B02,1,305,13687,12442,303
+follow-ups,tensor split,default,B03,1,0,14849,119,0
+follow-ups,tensor split,default,B03,1,5,2076,878,279
+follow-ups,tensor split,default,B03,1,10,2360,1118,301
+follow-ups,tensor split,default,B03,1,15,2707,1466,301
+follow-ups,tensor split,default,B03,1,20,3054,1812,301
+follow-ups,tensor split,default,B03,1,25,4000,2759,301
+follow-ups,tensor split,default,B03,1,30,4620,3378,301
+follow-ups,tensor split,default,B03,1,35,6149,4907,301
+follow-ups,tensor split,default,B03,1,40,7519,6277,301
+follow-ups,tensor split,default,B03,1,45,7519,6277,301
+follow-ups,tensor split,default,B03,1,51,9669,8428,301
+follow-ups,tensor split,default,B03,1,56,10268,9026,301
+follow-ups,tensor split,default,B03,1,61,10700,9459,301
+follow-ups,tensor split,default,B03,1,66,11146,9904,301
+follow-ups,tensor split,default,B03,1,71,11302,10060,301
+follow-ups,tensor split,default,B03,1,76,10448,9207,301
+follow-ups,tensor split,default,B03,1,81,10557,9315,301
+follow-ups,tensor split,default,B03,1,86,10856,9614,301
+follow-ups,tensor split,default,B03,1,91,11156,9914,301
+follow-ups,tensor split,default,B03,1,96,10345,9103,301
+follow-ups,tensor split,default,B03,1,100,10494,9253,301
+follow-ups,tensor split,default,B03,1,105,10944,9702,301
+follow-ups,tensor split,default,B03,1,110,11393,10151,301
+follow-ups,tensor split,default,B03,1,115,10240,8998,301
+follow-ups,tensor split,default,B03,1,120,10539,9298,301
+follow-ups,tensor split,default,B03,1,125,10839,9598,301
+follow-ups,tensor split,default,B03,1,130,10200,8958,301
+follow-ups,tensor split,default,B03,1,135,11701,10460,301
+follow-ups,tensor split,default,B03,1,140,12594,11353,301
+follow-ups,tensor split,default,B03,1,145,12134,10892,301
+follow-ups,tensor split,default,B03,1,150,13197,11956,301
+follow-ups,tensor split,default,B03,1,156,14453,13211,301
+follow-ups,tensor split,default,B03,1,161,12957,11715,301
+follow-ups,tensor split,default,B03,1,166,12956,11714,301
+follow-ups,tensor split,default,B03,1,171,14049,12808,301
+follow-ups,tensor split,default,B03,1,176,13121,11880,301
+follow-ups,tensor split,default,B03,1,181,12223,10982,301
+follow-ups,tensor split,default,B03,1,186,10299,9057,301
+follow-ups,tensor split,default,B03,1,191,11541,10299,301
+follow-ups,tensor split,default,B03,1,196,12244,11002,301
+follow-ups,tensor split,default,B03,1,200,10954,9712,301
+follow-ups,tensor split,default,B03,1,205,10189,8944,303
+follow-ups,tensor split,default,B03,1,210,11413,10168,303
+follow-ups,tensor split,default,B03,1,215,11778,10534,303
+follow-ups,tensor split,default,B03,1,220,10529,9285,303
+follow-ups,tensor split,default,B03,1,225,13254,12010,303
+follow-ups,tensor split,default,B03,1,230,13911,12666,303
+follow-ups,tensor split,default,B03,1,235,12806,11562,303
+follow-ups,tensor split,default,B03,1,240,13640,12396,303
+follow-ups,tensor split,default,B03,1,245,15286,14042,303
+follow-ups,tensor split,default,B03,1,251,15286,14042,303
+follow-ups,tensor split,default,B03,1,256,10251,9007,303
+follow-ups,tensor split,default,B03,1,261,10502,9258,303
+follow-ups,tensor split,default,B03,1,266,11997,10753,303
+follow-ups,tensor split,default,B03,1,271,11997,10753,303
+follow-ups,tensor split,default,B03,1,276,12732,11487,303
+follow-ups,tensor split,default,B03,1,281,13304,12059,303
+follow-ups,tensor split,default,B03,1,286,13671,12427,303
+follow-ups,tensor split,default,B03,1,291,12867,11623,303
+follow-ups,tensor split,default,B03,1,296,12572,11327,303
+follow-ups,tensor split,default,B03,1,300,13686,12441,303
+follow-ups,tensor split,cache off,B01,1,0,182,15,0
+follow-ups,tensor split,cache off,B01,1,5,1838,662,271
+follow-ups,tensor split,cache off,B01,1,10,2363,1118,301
+follow-ups,tensor split,cache off,B01,1,15,2516,1272,301
+follow-ups,tensor split,cache off,B01,1,20,2668,1424,301
+follow-ups,tensor split,cache off,B01,1,25,2911,1664,303
+follow-ups,tensor split,cache off,B01,1,30,3593,2346,303
+follow-ups,tensor split,cache off,B01,1,35,3145,1898,303
+follow-ups,tensor split,cache off,B01,1,40,3599,2352,303
+follow-ups,tensor split,cache off,B01,1,45,3599,2352,303
+follow-ups,tensor split,cache off,B01,1,50,3001,1754,303
+follow-ups,tensor split,cache off,B01,1,55,3448,2201,303
+follow-ups,tensor split,cache off,B01,1,61,3299,2052,303
+follow-ups,tensor split,cache off,B01,1,66,3451,2204,303
+follow-ups,tensor split,cache off,B01,1,71,3451,2204,303
+follow-ups,tensor split,cache off,B01,1,76,3601,2354,303
+follow-ups,tensor split,cache off,B01,1,81,3901,2654,303
+follow-ups,tensor split,cache off,B01,1,86,4200,2953,303
+follow-ups,tensor split,cache off,B01,1,91,4200,2954,303
+follow-ups,tensor split,cache off,B01,1,96,4350,3103,303
+follow-ups,tensor split,cache off,B01,1,101,4799,3552,303
+follow-ups,tensor split,cache off,B01,1,106,5248,4002,303
+follow-ups,tensor split,cache off,B01,1,111,5101,3854,303
+follow-ups,tensor split,cache off,B01,1,116,5400,4153,303
+follow-ups,tensor split,cache off,B01,1,120,5700,4453,303
+follow-ups,tensor split,cache off,B01,1,125,3740,2493,303
+follow-ups,tensor split,cache off,B01,1,130,3990,2743,303
+follow-ups,tensor split,cache off,B01,1,135,4801,3554,303
+follow-ups,tensor split,cache off,B01,1,140,4804,3557,303
+follow-ups,tensor split,cache off,B01,1,145,7050,5803,303
+follow-ups,tensor split,cache off,B01,1,150,8396,7150,303
+follow-ups,tensor split,cache off,B01,1,155,9372,8126,303
+follow-ups,tensor split,cache off,B01,1,160,11988,10741,303
+follow-ups,tensor split,cache off,B01,1,165,11988,10741,303
+follow-ups,tensor split,cache off,B01,1,170,7483,6236,303
+follow-ups,tensor split,cache off,B01,1,175,4678,3431,303
+follow-ups,tensor split,cache off,B01,1,181,4657,3410,303
+follow-ups,tensor split,cache off,B01,1,186,4657,3410,303
+follow-ups,tensor split,cache off,B01,1,191,4208,2962,303
+follow-ups,tensor split,cache off,B01,1,196,4059,2812,303
+follow-ups,tensor split,cache off,B01,1,201,4657,3410,303
+follow-ups,tensor split,cache off,B01,1,206,4059,2812,303
+follow-ups,tensor split,cache off,B01,1,211,3909,2662,303
+follow-ups,tensor split,cache off,B01,1,216,4192,2945,303
+follow-ups,tensor split,cache off,B01,1,221,5854,4608,303
+follow-ups,tensor split,cache off,B01,1,226,5854,4608,303
+follow-ups,tensor split,cache off,B01,1,231,4808,3561,303
+follow-ups,tensor split,cache off,B01,1,236,4043,2796,303
+follow-ups,tensor split,cache off,B01,1,240,5245,3998,303
+follow-ups,tensor split,cache off,B01,1,245,5855,4608,303
+follow-ups,tensor split,cache off,B01,1,250,5009,3762,303
+follow-ups,tensor split,cache off,B01,1,255,4342,3095,303
+follow-ups,tensor split,cache off,B01,1,260,4808,3561,303
+follow-ups,tensor split,cache off,B01,1,265,4808,3561,303
+follow-ups,tensor split,cache off,B01,1,270,5556,4309,303
+follow-ups,tensor split,cache off,B01,1,275,7202,5955,303
+follow-ups,tensor split,cache off,B01,1,280,7202,5955,303
+follow-ups,tensor split,cache off,B01,1,285,8102,6855,303
+follow-ups,tensor split,cache off,B01,1,290,9596,8350,303
+follow-ups,tensor split,cache off,B01,1,295,9596,8350,303
+follow-ups,tensor split,cache off,B02,1,0,13576,119,0
+follow-ups,tensor split,cache off,B02,1,5,2064,866,279
+follow-ups,tensor split,cache off,B02,1,10,2360,1118,301
+follow-ups,tensor split,cache off,B02,1,15,2513,1272,301
+follow-ups,tensor split,cache off,B02,1,20,2666,1424,301
+follow-ups,tensor split,cache off,B02,1,25,3125,1881,303
+follow-ups,tensor split,cache off,B02,1,30,3593,2349,303
+follow-ups,tensor split,cache off,B02,1,35,2696,1452,303
+follow-ups,tensor split,cache off,B02,1,40,3596,2352,303
+follow-ups,tensor split,cache off,B02,1,45,3447,2203,303
+follow-ups,tensor split,cache off,B02,1,50,3447,2203,303
+follow-ups,tensor split,cache off,B02,1,55,3447,2203,303
+follow-ups,tensor split,cache off,B02,1,60,2977,1733,303
+follow-ups,tensor split,cache off,B02,1,66,3445,2201,303
+follow-ups,tensor split,cache off,B02,1,71,3446,2202,303
+follow-ups,tensor split,cache off,B02,1,76,3596,2352,303
+follow-ups,tensor split,cache off,B02,1,81,3895,2651,303
+follow-ups,tensor split,cache off,B02,1,86,4194,2950,303
+follow-ups,tensor split,cache off,B02,1,91,4347,3103,303
+follow-ups,tensor split,cache off,B02,1,96,4796,3552,303
+follow-ups,tensor split,cache off,B02,1,101,5246,4002,303
+follow-ups,tensor split,cache off,B02,1,106,5098,3854,303
+follow-ups,tensor split,cache off,B02,1,111,5397,4153,303
+follow-ups,tensor split,cache off,B02,1,116,5697,4453,303
+follow-ups,tensor split,cache off,B02,1,121,3305,2061,303
+follow-ups,tensor split,cache off,B02,1,125,3320,2076,303
+follow-ups,tensor split,cache off,B02,1,130,4412,3168,303
+follow-ups,tensor split,cache off,B02,1,135,4804,3560,303
+follow-ups,tensor split,cache off,B02,1,140,6585,5341,303
+follow-ups,tensor split,cache off,B02,1,145,8396,7152,303
+follow-ups,tensor split,cache off,B02,1,150,8822,7578,303
+follow-ups,tensor split,cache off,B02,1,155,11988,10744,303
+follow-ups,tensor split,cache off,B02,1,160,11988,10744,303
+follow-ups,tensor split,cache off,B02,1,165,7201,5957,303
+follow-ups,tensor split,cache off,B02,1,170,4490,3246,303
+follow-ups,tensor split,cache off,B02,1,175,4807,3562,303
+follow-ups,tensor split,cache off,B02,1,180,4807,3562,303
+follow-ups,tensor split,cache off,B02,1,185,4040,2796,303
+follow-ups,tensor split,cache off,B02,1,191,4044,2800,303
+follow-ups,tensor split,cache off,B02,1,196,4657,3413,303
+follow-ups,tensor split,cache off,B02,1,201,3939,2695,303
+follow-ups,tensor split,cache off,B02,1,206,4208,2964,303
+follow-ups,tensor split,cache off,B02,1,211,4808,3564,303
+follow-ups,tensor split,cache off,B02,1,216,5854,4610,303
+follow-ups,tensor split,cache off,B02,1,221,4956,3712,303
+follow-ups,tensor split,cache off,B02,1,226,4508,3264,303
+follow-ups,tensor split,cache off,B02,1,231,4658,3414,303
+follow-ups,tensor split,cache off,B02,1,236,5855,4611,303
+follow-ups,tensor split,cache off,B02,1,241,5412,4168,303
+follow-ups,tensor split,cache off,B02,1,246,4342,3098,303
+follow-ups,tensor split,cache off,B02,1,250,4048,2804,303
+follow-ups,tensor split,cache off,B02,1,255,4808,3564,303
+follow-ups,tensor split,cache off,B02,1,260,4957,3713,303
+follow-ups,tensor split,cache off,B02,1,265,6530,5286,303
+follow-ups,tensor split,cache off,B02,1,270,7202,5958,303
+follow-ups,tensor split,cache off,B02,1,275,7355,6111,303
+follow-ups,tensor split,cache off,B02,1,280,9446,8202,303
+follow-ups,tensor split,cache off,B02,1,285,9596,8352,303
+follow-ups,tensor split,cache off,B03,1,0,1174,119,0
+follow-ups,tensor split,cache off,B03,1,5,1984,785,279
+follow-ups,tensor split,cache off,B03,1,10,2360,1118,301
+follow-ups,tensor split,cache off,B03,1,15,2513,1271,301
+follow-ups,tensor split,cache off,B03,1,20,2666,1424,301
+follow-ups,tensor split,cache off,B03,1,25,3125,1880,303
+follow-ups,tensor split,cache off,B03,1,30,3593,2349,303
+follow-ups,tensor split,cache off,B03,1,35,2696,1452,303
+follow-ups,tensor split,cache off,B03,1,40,3595,2350,303
+follow-ups,tensor split,cache off,B03,1,45,3595,2350,303
+follow-ups,tensor split,cache off,B03,1,51,3445,2201,303
+follow-ups,tensor split,cache off,B03,1,56,3445,2201,303
+follow-ups,tensor split,cache off,B03,1,61,2997,1752,303
+follow-ups,tensor split,cache off,B03,1,66,3446,2201,303
+follow-ups,tensor split,cache off,B03,1,71,3446,2202,303
+follow-ups,tensor split,cache off,B03,1,76,3596,2351,303
+follow-ups,tensor split,cache off,B03,1,81,3895,2651,303
+follow-ups,tensor split,cache off,B03,1,86,4195,2950,303
+follow-ups,tensor split,cache off,B03,1,91,4348,3103,303
+follow-ups,tensor split,cache off,B03,1,96,4797,3552,303
+follow-ups,tensor split,cache off,B03,1,100,5246,4001,303
+follow-ups,tensor split,cache off,B03,1,105,5200,3956,303
+follow-ups,tensor split,cache off,B03,1,110,5397,4153,303
+follow-ups,tensor split,cache off,B03,1,115,5697,4453,303
+follow-ups,tensor split,cache off,B03,1,120,5699,4454,303
+follow-ups,tensor split,cache off,B03,1,125,3305,2061,303
+follow-ups,tensor split,cache off,B03,1,130,4652,3408,303
+follow-ups,tensor split,cache off,B03,1,135,4802,3557,303
+follow-ups,tensor split,cache off,B03,1,140,6935,5691,303
+follow-ups,tensor split,cache off,B03,1,145,8394,7149,303
+follow-ups,tensor split,cache off,B03,1,151,8992,7748,303
+follow-ups,tensor split,cache off,B03,1,156,11985,10741,303
+follow-ups,tensor split,cache off,B03,1,161,11985,10741,303
+follow-ups,tensor split,cache off,B03,1,166,7497,6253,303
+follow-ups,tensor split,cache off,B03,1,171,4615,3371,303
+follow-ups,tensor split,cache off,B03,1,176,4654,3410,303
+follow-ups,tensor split,cache off,B03,1,181,4654,3410,303
+follow-ups,tensor split,cache off,B03,1,186,3607,2363,303
+follow-ups,tensor split,cache off,B03,1,191,4056,2812,303
+follow-ups,tensor split,cache off,B03,1,195,4654,3410,303
+follow-ups,tensor split,cache off,B03,1,200,4056,2812,303
+follow-ups,tensor split,cache off,B03,1,205,4376,3132,303
+follow-ups,tensor split,cache off,B03,1,210,4808,3564,303
+follow-ups,tensor split,cache off,B03,1,215,5852,4607,303
+follow-ups,tensor split,cache off,B03,1,220,4954,3710,303
+follow-ups,tensor split,cache off,B03,1,225,5066,3822,303
+follow-ups,tensor split,cache off,B03,1,230,4652,3408,303
+follow-ups,tensor split,cache off,B03,1,235,5852,4608,303
+follow-ups,tensor split,cache off,B03,1,240,5852,4608,303
+follow-ups,tensor split,cache off,B03,1,246,4955,3711,303
+follow-ups,tensor split,cache off,B03,1,251,4356,3112,303
+follow-ups,tensor split,cache off,B03,1,256,4655,3411,303
+follow-ups,tensor split,cache off,B03,1,261,5104,3860,303
+follow-ups,tensor split,cache off,B03,1,266,7050,5805,303
+follow-ups,tensor split,cache off,B03,1,271,7050,5805,303
+follow-ups,tensor split,cache off,B03,1,276,8094,6850,303
+follow-ups,tensor split,cache off,B03,1,281,9444,8200,303
+follow-ups,tensor split,cache off,B03,1,286,9444,8200,303
+follow-ups,tensor split,both off,B01,1,0,9030,119,0
+follow-ups,tensor split,both off,B01,1,5,2014,813,279
+follow-ups,tensor split,both off,B01,1,10,2202,959,300
+follow-ups,tensor split,both off,B01,1,15,2207,964,300
+follow-ups,tensor split,both off,B01,1,20,2210,967,300
+follow-ups,tensor split,both off,B01,1,25,2240,995,301
+follow-ups,tensor split,both off,B01,1,30,2240,995,301
+follow-ups,tensor split,both off,B01,1,35,2242,998,301
+follow-ups,tensor split,both off,B01,1,40,2242,998,301
+follow-ups,tensor split,both off,B01,1,45,2242,998,301
+follow-ups,tensor split,both off,B01,1,50,2242,998,301
+follow-ups,tensor split,both off,B01,1,55,2242,998,301
+follow-ups,tensor split,both off,B01,1,61,2243,998,301
+follow-ups,tensor split,both off,B01,1,66,2246,1002,301
+follow-ups,tensor split,both off,B01,1,71,2246,1002,301
+follow-ups,tensor split,both off,B01,1,76,2246,1002,301
+follow-ups,tensor split,both off,B01,1,81,2249,1005,301
+follow-ups,tensor split,both off,B01,1,86,2249,1005,301
+follow-ups,tensor split,both off,B01,1,91,2249,1005,301
+follow-ups,tensor split,both off,B01,1,96,2251,1007,301
+follow-ups,tensor split,both off,B01,1,101,2251,1007,301
+follow-ups,tensor split,both off,B01,1,106,2252,1008,301
+follow-ups,tensor split,both off,B01,1,111,2254,1010,301
+follow-ups,tensor split,both off,B01,1,116,2261,1014,303
+follow-ups,tensor split,both off,B01,1,120,2261,1014,303
+follow-ups,tensor split,both off,B01,1,125,2262,1015,303
+follow-ups,tensor split,both off,B01,1,130,2262,1015,303
+follow-ups,tensor split,both off,B01,1,135,2263,1016,303
+follow-ups,tensor split,both off,B01,1,140,2264,1017,303
+follow-ups,tensor split,both off,B01,1,145,2264,1017,303
+follow-ups,tensor split,both off,B01,1,150,2264,1017,303
+follow-ups,tensor split,both off,B01,1,155,2264,1017,303
+follow-ups,tensor split,both off,B01,1,160,2264,1017,303
+follow-ups,tensor split,both off,B01,1,165,2264,1017,303
+follow-ups,tensor split,both off,B01,1,170,2264,1017,303
+follow-ups,tensor split,both off,B01,1,175,2264,1017,303
+follow-ups,tensor split,both off,B01,1,181,2264,1017,303
+follow-ups,tensor split,both off,B01,1,186,2264,1018,303
+follow-ups,tensor split,both off,B01,1,191,2264,1018,303
+follow-ups,tensor split,both off,B01,1,196,2264,1018,303
+follow-ups,tensor split,both off,B01,1,201,2265,1018,303
+follow-ups,tensor split,both off,B01,1,206,2265,1018,303
+follow-ups,tensor split,both off,B01,1,211,2265,1018,303
+follow-ups,tensor split,both off,B01,1,216,2265,1018,303
+follow-ups,tensor split,both off,B01,1,221,2265,1018,303
+follow-ups,tensor split,both off,B01,1,226,2265,1018,303
+follow-ups,tensor split,both off,B01,1,231,2265,1018,303
+follow-ups,tensor split,both off,B01,1,236,2265,1018,303
+follow-ups,tensor split,both off,B01,1,240,2265,1018,303
+follow-ups,tensor split,both off,B02,1,0,1029,119,0
+follow-ups,tensor split,both off,B02,1,5,10682,120,0
+follow-ups,tensor split,both off,B02,1,10,17570,335,72
+follow-ups,tensor split,both off,B02,1,15,2174,960,300
+follow-ups,tensor split,both off,B02,1,20,2179,965,300
+follow-ups,tensor split,both off,B02,1,25,2183,968,300
+follow-ups,tensor split,both off,B02,1,30,2194,979,300
+follow-ups,tensor split,both off,B02,1,35,2215,999,301
+follow-ups,tensor split,both off,B02,1,40,2196,980,301
+follow-ups,tensor split,both off,B02,1,45,2216,1000,301
+follow-ups,tensor split,both off,B02,1,50,2216,1001,301
+follow-ups,tensor split,both off,B02,1,55,2216,1001,301
+follow-ups,tensor split,both off,B02,1,60,2216,1001,301
+follow-ups,tensor split,both off,B02,1,65,2216,1001,301
+follow-ups,tensor split,both off,B02,1,71,2220,1004,301
+follow-ups,tensor split,both off,B02,1,76,2220,1004,301
+follow-ups,tensor split,both off,B02,1,81,2220,1005,301
+follow-ups,tensor split,both off,B02,1,86,2220,1005,301
+follow-ups,tensor split,both off,B02,1,91,2221,1005,301
+follow-ups,tensor split,both off,B02,1,96,2221,1005,301
+follow-ups,tensor split,both off,B02,1,101,2221,1006,301
+follow-ups,tensor split,both off,B02,1,106,2223,1007,301
+follow-ups,tensor split,both off,B02,1,111,2224,1008,301
+follow-ups,tensor split,both off,B02,1,116,2224,1008,301
+follow-ups,tensor split,both off,B02,1,121,2229,1010,303
+follow-ups,tensor split,both off,B02,1,126,2234,1015,303
+follow-ups,tensor split,both off,B02,1,131,2234,1015,303
+follow-ups,tensor split,both off,B02,1,135,2235,1016,303
+follow-ups,tensor split,both off,B02,1,140,2235,1016,303
+follow-ups,tensor split,both off,B02,1,145,2236,1017,303
+follow-ups,tensor split,both off,B02,1,150,2237,1018,303
+follow-ups,tensor split,both off,B02,1,155,2237,1018,303
+follow-ups,tensor split,both off,B02,1,160,2237,1018,303
+follow-ups,tensor split,both off,B02,1,165,2237,1018,303
+follow-ups,tensor split,both off,B02,1,170,2237,1018,303
+follow-ups,tensor split,both off,B02,1,175,2237,1018,303
+follow-ups,tensor split,both off,B02,1,180,2237,1018,303
+follow-ups,tensor split,both off,B02,1,185,2237,1018,303
+follow-ups,tensor split,both off,B02,1,190,2237,1018,303
+follow-ups,tensor split,both off,B02,1,196,2238,1019,303
+follow-ups,tensor split,both off,B02,1,201,2238,1019,303
+follow-ups,tensor split,both off,B02,1,206,2238,1019,303
+follow-ups,tensor split,both off,B02,1,211,2238,1019,303
+follow-ups,tensor split,both off,B02,1,216,2238,1019,303
+follow-ups,tensor split,both off,B02,1,221,2238,1019,303
+follow-ups,tensor split,both off,B02,1,226,2238,1019,303
+follow-ups,tensor split,both off,B02,1,231,2238,1019,303
+follow-ups,tensor split,both off,B02,1,236,2238,1019,303
+follow-ups,tensor split,both off,B02,1,241,2238,1019,303
+follow-ups,tensor split,both off,B02,1,246,2238,1019,303
+follow-ups,tensor split,both off,B02,1,251,2238,1019,303
+follow-ups,tensor split,both off,B03,1,0,300,118,0
+follow-ups,tensor split,both off,B03,1,5,1965,767,279
+follow-ups,tensor split,both off,B03,1,10,2200,959,300
+follow-ups,tensor split,both off,B03,1,15,2205,964,300
+follow-ups,tensor split,both off,B03,1,20,2208,967,300
+follow-ups,tensor split,both off,B03,1,25,2243,1001,301
+follow-ups,tensor split,both off,B03,1,30,2243,1001,301
+follow-ups,tensor split,both off,B03,1,35,2243,1002,301
+follow-ups,tensor split,both off,B03,1,40,2243,1002,301
+follow-ups,tensor split,both off,B03,1,45,2243,1002,301
+follow-ups,tensor split,both off,B03,1,50,2243,1002,301
+follow-ups,tensor split,both off,B03,1,56,2245,1003,301
+follow-ups,tensor split,both off,B03,1,61,2245,1003,301
+follow-ups,tensor split,both off,B03,1,66,2245,1004,301
+follow-ups,tensor split,both off,B03,1,71,2246,1004,301
+follow-ups,tensor split,both off,B03,1,76,2246,1004,301
+follow-ups,tensor split,both off,B03,1,81,2246,1004,301
+follow-ups,tensor split,both off,B03,1,86,2246,1005,301
+follow-ups,tensor split,both off,B03,1,91,2247,1005,301
+follow-ups,tensor split,both off,B03,1,96,2248,1007,301
+follow-ups,tensor split,both off,B03,1,101,2248,1007,301
+follow-ups,tensor split,both off,B03,1,105,2249,1008,301
+follow-ups,tensor split,both off,B03,1,110,2250,1008,301
+follow-ups,tensor split,both off,B03,1,115,2254,1010,303
+follow-ups,tensor split,both off,B03,1,120,2257,1012,303
+follow-ups,tensor split,both off,B03,1,125,2257,1013,303
+follow-ups,tensor split,both off,B03,1,130,2258,1014,303
+follow-ups,tensor split,both off,B03,1,135,2258,1014,303
+follow-ups,tensor split,both off,B03,1,140,2258,1014,303
+follow-ups,tensor split,both off,B03,1,145,2259,1015,303
+follow-ups,tensor split,both off,B03,1,151,2265,1020,303
+follow-ups,tensor split,both off,B03,1,156,2265,1020,303
+follow-ups,tensor split,both off,B03,1,161,2265,1020,303
+follow-ups,tensor split,both off,B03,1,166,2265,1020,303
+follow-ups,tensor split,both off,B03,1,171,2265,1020,303
+follow-ups,tensor split,both off,B03,1,176,2265,1020,303
+follow-ups,tensor split,both off,B03,1,181,2265,1020,303
+follow-ups,tensor split,both off,B03,1,186,2265,1021,303
+follow-ups,tensor split,both off,B03,1,191,2266,1021,303
+follow-ups,tensor split,both off,B03,1,196,2266,1021,303
+follow-ups,tensor split,both off,B03,1,200,2266,1021,303
+follow-ups,tensor split,both off,B03,1,205,2266,1021,303
+follow-ups,tensor split,both off,B03,1,210,2266,1021,303
+follow-ups,tensor split,both off,B03,1,215,2266,1021,303
+follow-ups,tensor split,both off,B03,1,220,2266,1022,303
+follow-ups,tensor split,both off,B03,1,225,2266,1022,303
+follow-ups,tensor split,both off,B03,1,230,2266,1022,303
+follow-ups,tensor split,both off,B03,1,235,2266,1022,303
+follow-ups,tensor split,both off,B03,1,240,2266,1022,303
+follow-ups,tensor split,both off,B03,1,245,2266,1022,303
+two-servers,two servers,default,B01,1,0,7158,119,0
+two-servers,two servers,default,B01,1,5,1388,374,113
+two-servers,two servers,default,B01,1,10,1818,765,128
+two-servers,two servers,default,B01,1,15,2165,1111,128
+two-servers,two servers,default,B01,1,20,2165,1111,128
+two-servers,two servers,default,B01,1,25,2512,1458,128
+two-servers,two servers,default,B01,1,31,3013,1959,128
+two-servers,two servers,default,B01,1,36,3013,1959,128
+two-servers,two servers,default,B01,1,41,3013,1959,128
+two-servers,two servers,default,B01,1,46,3700,2647,128
+two-servers,two servers,default,B01,1,51,3700,2647,128
+two-servers,two servers,default,B01,1,56,4388,3334,128
+two-servers,two servers,default,B01,1,60,4388,3334,128
+two-servers,two servers,default,B01,1,65,4388,3334,128
+two-servers,two servers,default,B01,1,70,5076,4022,128
+two-servers,two servers,default,B01,1,75,5464,4410,128
+two-servers,two servers,default,B01,1,80,5763,4710,128
+two-servers,two servers,default,B01,1,86,5763,4710,128
+two-servers,two servers,default,B01,2,3,8623,119,0
+two-servers,two servers,default,B01,2,5,1246,272,91
+two-servers,two servers,default,B01,2,10,1817,763,128
+two-servers,two servers,default,B01,2,15,2163,1110,128
+two-servers,two servers,default,B01,2,20,2163,1110,128
+two-servers,two servers,default,B01,2,25,2510,1456,128
+two-servers,two servers,default,B01,2,31,3009,1956,128
+two-servers,two servers,default,B01,2,36,3009,1956,128
+two-servers,two servers,default,B01,2,41,3009,1956,128
+two-servers,two servers,default,B01,2,46,3697,2643,128
+two-servers,two servers,default,B01,2,51,3697,2643,128
+two-servers,two servers,default,B01,2,56,4384,3331,128
+two-servers,two servers,default,B01,2,60,4384,3331,128
+two-servers,two servers,default,B01,2,65,4384,3331,128
+two-servers,two servers,default,B01,2,70,5073,4020,128
+two-servers,two servers,default,B01,2,75,5461,4408,128
+two-servers,two servers,default,B01,2,80,5760,4707,128
+two-servers,two servers,default,B01,2,86,5760,4707,128
+two-servers,two servers,default,B02,1,0,2740,119,0
+two-servers,two servers,default,B02,1,5,1388,374,113
+two-servers,two servers,default,B02,1,10,1818,765,128
+two-servers,two servers,default,B02,1,15,2165,1111,128
+two-servers,two servers,default,B02,1,20,2165,1111,128
+two-servers,two servers,default,B02,1,25,2511,1458,128
+two-servers,two servers,default,B02,1,31,3013,1959,128
+two-servers,two servers,default,B02,1,36,3013,1959,128
+two-servers,two servers,default,B02,1,41,3013,1959,128
+two-servers,two servers,default,B02,1,46,3700,2647,128
+two-servers,two servers,default,B02,1,51,3700,2647,128
+two-servers,two servers,default,B02,1,56,4388,3334,128
+two-servers,two servers,default,B02,1,60,4388,3334,128
+two-servers,two servers,default,B02,1,65,4388,3334,128
+two-servers,two servers,default,B02,1,70,5076,4022,128
+two-servers,two servers,default,B02,1,75,5464,4410,128
+two-servers,two servers,default,B02,1,80,5763,4710,128
+two-servers,two servers,default,B02,1,86,5763,4710,128
+two-servers,two servers,default,B02,2,3,3470,119,0
+two-servers,two servers,default,B02,2,5,16611,228,36
+two-servers,two servers,default,B02,2,10,1817,763,128
+two-servers,two servers,default,B02,2,15,2163,1110,128
+two-servers,two servers,default,B02,2,20,2163,1110,128
+two-servers,two servers,default,B02,2,25,2510,1456,128
+two-servers,two servers,default,B02,2,31,3009,1956,128
+two-servers,two servers,default,B02,2,36,3009,1956,128
+two-servers,two servers,default,B02,2,41,3009,1956,128
+two-servers,two servers,default,B02,2,46,3697,2643,128
+two-servers,two servers,default,B02,2,51,3697,2643,128
+two-servers,two servers,default,B02,2,56,4384,3331,128
+two-servers,two servers,default,B02,2,60,4384,3331,128
+two-servers,two servers,default,B02,2,65,4384,3331,128
+two-servers,two servers,default,B02,2,70,5073,4020,128
+two-servers,two servers,default,B02,2,75,5461,4408,128
+two-servers,two servers,default,B02,2,80,5761,4707,128
+two-servers,two servers,default,B02,2,86,5761,4707,128
+two-servers,two servers,default,B03,1,0,177,13,0
+two-servers,two servers,default,B03,1,5,1388,374,113
+two-servers,two servers,default,B03,1,10,1818,765,128
+two-servers,two servers,default,B03,1,15,2165,1111,128
+two-servers,two servers,default,B03,1,20,2165,1111,128
+two-servers,two servers,default,B03,1,25,2512,1458,128
+two-servers,two servers,default,B03,1,30,3013,1959,128
+two-servers,two servers,default,B03,1,36,3013,1959,128
+two-servers,two servers,default,B03,1,41,3013,1959,128
+two-servers,two servers,default,B03,1,46,3700,2647,128
+two-servers,two servers,default,B03,1,51,3700,2647,128
+two-servers,two servers,default,B03,1,56,4388,3334,128
+two-servers,two servers,default,B03,1,60,4388,3334,128
+two-servers,two servers,default,B03,1,65,4388,3334,128
+two-servers,two servers,default,B03,1,70,5076,4022,128
+two-servers,two servers,default,B03,1,75,5464,4410,128
+two-servers,two servers,default,B03,1,80,5763,4710,128
+two-servers,two servers,default,B03,1,85,5763,4710,128
+two-servers,two servers,default,B03,2,3,195,19,0
+two-servers,two servers,default,B03,2,5,17616,228,36
+two-servers,two servers,default,B03,2,10,1817,763,128
+two-servers,two servers,default,B03,2,15,2163,1110,128
+two-servers,two servers,default,B03,2,20,2163,1110,128
+two-servers,two servers,default,B03,2,25,2510,1456,128
+two-servers,two servers,default,B03,2,31,3009,1956,128
+two-servers,two servers,default,B03,2,36,3009,1956,128
+two-servers,two servers,default,B03,2,41,3009,1956,128
+two-servers,two servers,default,B03,2,46,3697,2643,128
+two-servers,two servers,default,B03,2,51,3697,2643,128
+two-servers,two servers,default,B03,2,56,4384,3331,128
+two-servers,two servers,default,B03,2,60,4384,3331,128
+two-servers,two servers,default,B03,2,65,4384,3331,128
+two-servers,two servers,default,B03,2,70,5073,4020,128
+two-servers,two servers,default,B03,2,75,5461,4408,128
+two-servers,two servers,default,B03,2,80,5761,4707,128
+two-servers,two servers,default,B03,2,85,5761,4707,128
+two-servers,two servers,both off,B01,1,0,10638,119,0
+two-servers,two servers,both off,B01,1,5,1388,374,113
+two-servers,two servers,both off,B01,1,10,1661,608,127
+two-servers,two servers,both off,B01,1,15,1664,611,127
+two-servers,two servers,both off,B01,1,20,1664,611,127
+two-servers,two servers,both off,B01,1,25,1667,614,127
+two-servers,two servers,both off,B01,1,30,1672,619,127
+two-servers,two servers,both off,B01,1,36,1672,619,127
+two-servers,two servers,both off,B01,1,41,1672,619,127
+two-servers,two servers,both off,B01,1,46,1672,620,127
+two-servers,two servers,both off,B01,1,51,1673,620,127
+two-servers,two servers,both off,B01,1,56,1673,620,127
+two-servers,two servers,both off,B01,1,61,1673,620,127
+two-servers,two servers,both off,B01,1,66,1673,620,127
+two-servers,two servers,both off,B01,1,70,1673,620,127
+two-servers,two servers,both off,B01,1,75,1673,620,127
+two-servers,two servers,both off,B01,1,80,1673,620,127
+two-servers,two servers,both off,B01,1,85,1673,620,127
+two-servers,two servers,both off,B01,2,3,12079,119,0
+two-servers,two servers,both off,B01,2,5,1332,335,100
+two-servers,two servers,both off,B01,2,10,1660,606,127
+two-servers,two servers,both off,B01,2,15,1662,610,127
+two-servers,two servers,both off,B01,2,20,1662,610,127
+two-servers,two servers,both off,B01,2,25,1666,613,127
+two-servers,two servers,both off,B01,2,30,1669,616,127
+two-servers,two servers,both off,B01,2,36,1669,616,127
+two-servers,two servers,both off,B01,2,41,1669,616,127
+two-servers,two servers,both off,B01,2,46,1669,616,127
+two-servers,two servers,both off,B01,2,51,1670,617,127
+two-servers,two servers,both off,B01,2,56,1670,617,127
+two-servers,two servers,both off,B01,2,61,1670,617,127
+two-servers,two servers,both off,B01,2,66,1670,617,127
+two-servers,two servers,both off,B01,2,70,1670,617,127
+two-servers,two servers,both off,B01,2,75,1670,618,127
+two-servers,two servers,both off,B01,2,80,1670,618,127
+two-servers,two servers,both off,B01,2,85,1670,618,127
+two-servers,two servers,both off,B02,1,0,292,111,0
+two-servers,two servers,both off,B02,1,5,1388,374,113
+two-servers,two servers,both off,B02,1,10,1661,608,127
+two-servers,two servers,both off,B02,1,15,1664,611,127
+two-servers,two servers,both off,B02,1,20,1664,611,127
+two-servers,two servers,both off,B02,1,25,1667,614,127
+two-servers,two servers,both off,B02,1,31,1672,619,127
+two-servers,two servers,both off,B02,1,36,1672,619,127
+two-servers,two servers,both off,B02,1,41,1672,619,127
+two-servers,two servers,both off,B02,1,46,1680,627,127
+two-servers,two servers,both off,B02,1,51,1680,628,127
+two-servers,two servers,both off,B02,1,56,1680,628,127
+two-servers,two servers,both off,B02,1,60,1680,628,127
+two-servers,two servers,both off,B02,1,65,1681,628,127
+two-servers,two servers,both off,B02,1,70,1681,628,127
+two-servers,two servers,both off,B02,1,75,1681,628,127
+two-servers,two servers,both off,B02,1,80,1681,628,127
+two-servers,two servers,both off,B02,1,86,1681,628,127
+two-servers,two servers,both off,B02,2,3,300,119,0
+two-servers,two servers,both off,B02,2,5,17616,228,36
+two-servers,two servers,both off,B02,2,10,1659,606,127
+two-servers,two servers,both off,B02,2,15,1662,610,127
+two-servers,two servers,both off,B02,2,20,1662,610,127
+two-servers,two servers,both off,B02,2,25,1666,613,127
+two-servers,two servers,both off,B02,2,31,1669,616,127
+two-servers,two servers,both off,B02,2,36,1669,616,127
+two-servers,two servers,both off,B02,2,41,1669,616,127
+two-servers,two servers,both off,B02,2,46,1677,624,127
+two-servers,two servers,both off,B02,2,51,1678,625,127
+two-servers,two servers,both off,B02,2,56,1678,625,127
+two-servers,two servers,both off,B02,2,60,1678,625,127
+two-servers,two servers,both off,B02,2,65,1678,625,127
+two-servers,two servers,both off,B02,2,70,1678,625,127
+two-servers,two servers,both off,B02,2,75,1678,625,127
+two-servers,two servers,both off,B02,2,80,1678,625,127
+two-servers,two servers,both off,B02,2,86,1678,625,127
+two-servers,two servers,both off,B03,1,0,335,119,0
+two-servers,two servers,both off,B03,1,5,1388,374,113
+two-servers,two servers,both off,B03,1,10,1661,608,127
+two-servers,two servers,both off,B03,1,15,1664,611,127
+two-servers,two servers,both off,B03,1,20,1664,611,127
+two-servers,two servers,both off,B03,1,25,1667,614,127
+two-servers,two servers,both off,B03,1,30,1672,619,127
+two-servers,two servers,both off,B03,1,35,1672,619,127
+two-servers,two servers,both off,B03,1,41,1672,619,127
+two-servers,two servers,both off,B03,1,46,1672,620,127
+two-servers,two servers,both off,B03,1,51,1672,620,127
+two-servers,two servers,both off,B03,1,56,1672,620,127
+two-servers,two servers,both off,B03,1,61,1672,620,127
+two-servers,two servers,both off,B03,1,66,1673,620,127
+two-servers,two servers,both off,B03,1,71,1673,620,127
+two-servers,two servers,both off,B03,1,75,1673,620,127
+two-servers,two servers,both off,B03,1,80,1673,620,127
+two-servers,two servers,both off,B03,1,85,1673,620,127
+two-servers,two servers,both off,B03,2,3,1446,119,0
+two-servers,two servers,both off,B03,2,5,17616,228,36
+two-servers,two servers,both off,B03,2,10,1659,606,127
+two-servers,two servers,both off,B03,2,15,1662,610,127
+two-servers,two servers,both off,B03,2,20,1662,610,127
+two-servers,two servers,both off,B03,2,25,1665,613,127
+two-servers,two servers,both off,B03,2,30,1669,616,127
+two-servers,two servers,both off,B03,2,35,1669,616,127
+two-servers,two servers,both off,B03,2,41,1669,616,127
+two-servers,two servers,both off,B03,2,46,1669,616,127
+two-servers,two servers,both off,B03,2,51,1669,617,127
+two-servers,two servers,both off,B03,2,56,1669,617,127
+two-servers,two servers,both off,B03,2,61,1669,617,127
+two-servers,two servers,both off,B03,2,66,1670,617,127
+two-servers,two servers,both off,B03,2,71,1670,617,127
+two-servers,two servers,both off,B03,2,75,1670,617,127
+two-servers,two servers,both off,B03,2,80,1670,617,127
+two-servers,two servers,both off,B03,2,85,1670,617,127
+variants,tensor split,default,B01,1,0,12844,119,0
+variants,tensor split,default,B01,1,5,2063,864,279
+variants,tensor split,default,B01,1,10,2360,1118,301
+variants,tensor split,default,B01,1,15,2707,1465,301
+variants,tensor split,default,B01,1,20,3054,1812,301
+variants,tensor split,default,B01,1,25,3398,2156,301
+variants,tensor split,default,B01,1,30,3861,2619,301
+variants,tensor split,default,B01,1,35,4465,3224,301
+variants,tensor split,default,B01,1,40,5069,3828,301
+variants,tensor split,default,B01,1,45,6631,5389,301
+variants,tensor split,default,B01,1,51,7229,5988,301
+variants,tensor split,default,B01,1,56,9389,8147,301
+variants,tensor split,default,B01,1,61,9389,8147,301
+variants,tensor split,default,B01,1,66,10833,9591,301
+variants,tensor split,default,B01,1,71,10833,9591,301
+variants,tensor split,default,B01,1,76,10836,9595,301
+variants,tensor split,default,B01,1,81,10800,9558,301
+variants,tensor split,default,B01,1,86,10389,9147,301
+variants,tensor split,default,B01,1,91,10990,9748,301
+variants,tensor split,default,B01,1,96,9582,8340,301
+variants,tensor split,default,B01,1,101,11215,9974,301
+variants,tensor split,default,B01,1,105,11271,10029,301
+variants,tensor split,default,B01,1,110,11271,10029,301
+variants,tensor split,default,B01,1,115,11271,10029,301
+variants,tensor split,default,B01,1,120,11271,10029,301
+variants,tensor split,default,B01,1,125,11271,10029,301
+variants,tensor split,default,B01,1,130,11271,10029,301
+variants,tensor split,default,B01,1,135,11011,9770,301
+variants,tensor split,default,B01,1,140,10947,9705,301
+variants,tensor split,default,B01,1,145,11545,10304,301
+variants,tensor split,default,B01,1,150,11545,10304,301
+variants,tensor split,default,B01,1,155,11546,10304,301
+variants,tensor split,default,B01,1,161,11546,10304,301
+variants,tensor split,default,B01,1,166,11546,10304,301
+variants,tensor split,default,B01,1,171,11546,10304,301
+variants,tensor split,default,B02,1,0,301,119,0
+variants,tensor split,default,B02,1,5,1977,779,279
+variants,tensor split,default,B02,1,10,2360,1118,301
+variants,tensor split,default,B02,1,15,2707,1466,301
+variants,tensor split,default,B02,1,20,3054,1812,301
+variants,tensor split,default,B02,1,25,3258,2016,301
+variants,tensor split,default,B02,1,30,3861,2619,301
+variants,tensor split,default,B02,1,35,4465,3224,301
+variants,tensor split,default,B02,1,40,5069,3828,301
+variants,tensor split,default,B02,1,45,6558,5316,301
+variants,tensor split,default,B02,1,51,7229,5988,301
+variants,tensor split,default,B02,1,56,9389,8147,301
+variants,tensor split,default,B02,1,61,9389,8148,301
+variants,tensor split,default,B02,1,66,10833,9591,301
+variants,tensor split,default,B02,1,71,10833,9591,301
+variants,tensor split,default,B02,1,76,10118,8876,301
+variants,tensor split,default,B02,1,81,10118,8876,301
+variants,tensor split,default,B02,1,86,10389,9147,301
+variants,tensor split,default,B02,1,91,10990,9748,301
+variants,tensor split,default,B02,1,96,9968,8726,301
+variants,tensor split,default,B02,1,101,10672,9431,301
+variants,tensor split,default,B02,1,105,11271,10029,301
+variants,tensor split,default,B02,1,110,11271,10029,301
+variants,tensor split,default,B02,1,115,11271,10029,301
+variants,tensor split,default,B02,1,120,11271,10029,301
+variants,tensor split,default,B02,1,125,11271,10029,301
+variants,tensor split,default,B02,1,130,11271,10029,301
+variants,tensor split,default,B02,1,135,11271,10029,301
+variants,tensor split,default,B02,1,140,10797,9556,301
+variants,tensor split,default,B02,1,145,11396,10154,301
+variants,tensor split,default,B02,1,150,11396,10154,301
+variants,tensor split,default,B02,1,156,11396,10154,301
+variants,tensor split,default,B02,1,161,11396,10155,301
+variants,tensor split,default,B02,1,166,11396,10155,301
+variants,tensor split,default,B02,1,171,11396,10155,301
+variants,tensor split,default,B02,1,176,11396,10155,301
+variants,tensor split,default,B03,1,0,1932,119,0
+variants,tensor split,default,B03,1,5,1990,792,279
+variants,tensor split,default,B03,1,10,2360,1118,301
+variants,tensor split,default,B03,1,15,2707,1466,301
+variants,tensor split,default,B03,1,20,3054,1812,301
+variants,tensor split,default,B03,1,25,3258,2016,301
+variants,tensor split,default,B03,1,30,3861,2619,301
+variants,tensor split,default,B03,1,35,4465,3224,301
+variants,tensor split,default,B03,1,40,5069,3828,301
+variants,tensor split,default,B03,1,45,6631,5389,301
+variants,tensor split,default,B03,1,51,7229,5988,301
+variants,tensor split,default,B03,1,56,9389,8147,301
+variants,tensor split,default,B03,1,61,9389,8147,301
+variants,tensor split,default,B03,1,66,10833,9591,301
+variants,tensor split,default,B03,1,71,10833,9591,301
+variants,tensor split,default,B03,1,76,10836,9595,301
+variants,tensor split,default,B03,1,81,10648,9407,301
+variants,tensor split,default,B03,1,86,10389,9147,301
+variants,tensor split,default,B03,1,91,10990,9748,301
+variants,tensor split,default,B03,1,95,10539,9298,301
+variants,tensor split,default,B03,1,100,10822,9580,301
+variants,tensor split,default,B03,1,105,11420,10179,301
+variants,tensor split,default,B03,1,110,11420,10179,301
+variants,tensor split,default,B03,1,115,11420,10179,301
+variants,tensor split,default,B03,1,120,11420,10179,301
+variants,tensor split,default,B03,1,125,11420,10179,301
+variants,tensor split,default,B03,1,130,11420,10179,301
+variants,tensor split,default,B03,1,135,10523,9281,301
+variants,tensor split,default,B03,1,140,10947,9705,301
+variants,tensor split,default,B03,1,146,11545,10304,301
+variants,tensor split,default,B03,1,151,11545,10304,301
+variants,tensor split,default,B03,1,156,11546,10304,301
+variants,tensor split,default,B03,1,161,11546,10304,301
+variants,tensor split,default,B03,1,166,11546,10304,301
+variants,tensor split,default,B03,1,171,11546,10304,301
+variants,tensor split,cache off,B01,1,0,190,18,0
+variants,tensor split,cache off,B01,1,5,1931,732,279
+variants,tensor split,cache off,B01,1,10,2360,1118,301
+variants,tensor split,cache off,B01,1,15,2513,1271,301
+variants,tensor split,cache off,B01,1,20,2666,1424,301
+variants,tensor split,cache off,B01,1,25,2825,1584,301
+variants,tensor split,cache off,B01,1,30,3288,2046,301
+variants,tensor split,cache off,B01,1,35,3883,2642,301
+variants,tensor split,cache off,B01,1,40,4487,3246,301
+variants,tensor split,cache off,B01,1,45,4422,3180,301
+variants,tensor split,cache off,B01,1,51,4491,3250,301
+variants,tensor split,cache off,B01,1,56,4495,3254,301
+variants,tensor split,cache off,B01,1,61,4248,3006,301
+variants,tensor split,cache off,B01,1,66,4499,3258,301
+variants,tensor split,cache off,B01,1,71,4054,2812,301
+variants,tensor split,cache off,B01,1,76,4503,3261,301
+variants,tensor split,cache off,B02,1,0,10422,119,0
+variants,tensor split,cache off,B02,1,5,2043,845,279
+variants,tensor split,cache off,B02,1,10,2360,1119,301
+variants,tensor split,cache off,B02,1,15,2513,1272,301
+variants,tensor split,cache off,B02,1,20,2666,1424,301
+variants,tensor split,cache off,B02,1,25,2826,1584,301
+variants,tensor split,cache off,B02,1,30,3432,2190,301
+variants,tensor split,cache off,B02,1,35,4183,2941,301
+variants,tensor split,cache off,B02,1,40,4488,3246,301
+variants,tensor split,cache off,B02,1,45,4492,3250,301
+variants,tensor split,cache off,B02,1,50,4492,3250,301
+variants,tensor split,cache off,B02,1,56,4496,3254,301
+variants,tensor split,cache off,B02,1,61,4201,2960,301
+variants,tensor split,cache off,B02,1,66,4499,3258,301
+variants,tensor split,cache off,B02,1,71,4412,3171,301
+variants,tensor split,cache off,B02,1,76,4503,3262,301
+variants,tensor split,cache off,B03,1,0,14404,119,0
+variants,tensor split,cache off,B03,1,5,2068,870,279
+variants,tensor split,cache off,B03,1,10,2360,1118,301
+variants,tensor split,cache off,B03,1,15,2513,1272,301
+variants,tensor split,cache off,B03,1,20,2666,1424,301
+variants,tensor split,cache off,B03,1,25,2825,1584,301
+variants,tensor split,cache off,B03,1,30,3431,2190,301
+variants,tensor split,cache off,B03,1,35,4183,2941,301
+variants,tensor split,cache off,B03,1,40,4488,3246,301
+variants,tensor split,cache off,B03,1,45,4492,3250,301
+variants,tensor split,cache off,B03,1,51,4492,3250,301
+variants,tensor split,cache off,B03,1,56,4498,3257,301
+variants,tensor split,cache off,B03,1,61,4203,2961,301
+variants,tensor split,cache off,B03,1,66,4502,3261,301
+variants,tensor split,cache off,B03,1,71,4506,3264,301
+variants,tensor split,cache off,B03,1,76,4506,3264,301
+variants,tensor split,both off,B01,1,0,10755,119,0
+variants,tensor split,both off,B01,1,5,2041,842,279
+variants,tensor split,both off,B01,1,10,2200,959,300
+variants,tensor split,both off,B01,1,15,2205,964,300
+variants,tensor split,both off,B01,1,20,2208,967,300
+variants,tensor split,both off,B01,1,25,2229,989,300
+variants,tensor split,both off,B01,1,30,2236,995,301
+variants,tensor split,both off,B01,1,35,2243,1002,301
+variants,tensor split,both off,B01,1,40,2247,1006,301
+variants,tensor split,both off,B01,1,45,2247,1006,301
+variants,tensor split,both off,B01,1,51,2247,1006,301
+variants,tensor split,both off,B01,1,56,2250,1009,301
+variants,tensor split,both off,B01,1,61,2252,1011,301
+variants,tensor split,both off,B01,1,66,2254,1012,301
+variants,tensor split,both off,B01,1,71,2257,1015,301
+variants,tensor split,both off,B01,1,76,2258,1016,301
+variants,tensor split,both off,B01,1,81,2260,1018,301
+variants,tensor split,both off,B01,1,86,2261,1019,301
+variants,tensor split,both off,B01,1,91,2261,1019,301
+variants,tensor split,both off,B01,1,96,2262,1021,301
+variants,tensor split,both off,B01,1,101,2264,1023,301
+variants,tensor split,both off,B01,1,105,2264,1023,301
+variants,tensor split,both off,B01,1,110,2264,1023,301
+variants,tensor split,both off,B01,1,115,2268,1027,301
+variants,tensor split,both off,B01,1,120,2268,1027,301
+variants,tensor split,both off,B01,1,125,2268,1027,301
+variants,tensor split,both off,B01,1,130,2268,1027,301
+variants,tensor split,both off,B01,1,135,2268,1027,301
+variants,tensor split,both off,B01,1,140,2268,1027,301
+variants,tensor split,both off,B01,1,145,2268,1027,301
+variants,tensor split,both off,B01,1,150,2268,1027,301
+variants,tensor split,both off,B01,1,156,2268,1027,301
+variants,tensor split,both off,B01,1,161,2269,1027,301
+variants,tensor split,both off,B01,1,166,2269,1027,301
+variants,tensor split,both off,B01,1,171,2269,1027,301
+variants,tensor split,both off,B01,1,176,2269,1027,301
+variants,tensor split,both off,B01,1,181,2269,1028,301
+variants,tensor split,both off,B01,1,186,2269,1028,301
+variants,tensor split,both off,B01,1,191,2269,1028,301
+variants,tensor split,both off,B02,1,0,8748,119,0
+variants,tensor split,both off,B02,1,5,2026,827,279
+variants,tensor split,both off,B02,1,10,2200,959,300
+variants,tensor split,both off,B02,1,15,2205,964,300
+variants,tensor split,both off,B02,1,20,2208,967,300
+variants,tensor split,both off,B02,1,25,2230,989,300
+variants,tensor split,both off,B02,1,30,2236,995,301
+variants,tensor split,both off,B02,1,35,2243,1002,301
+variants,tensor split,both off,B02,1,40,2247,1006,301
+variants,tensor split,both off,B02,1,45,2247,1006,301
+variants,tensor split,both off,B02,1,51,2247,1006,301
+variants,tensor split,both off,B02,1,56,2250,1009,301
+variants,tensor split,both off,B02,1,61,2252,1011,301
+variants,tensor split,both off,B02,1,66,2254,1013,301
+variants,tensor split,both off,B02,1,71,2254,1013,301
+variants,tensor split,both off,B02,1,76,2255,1014,301
+variants,tensor split,both off,B02,1,81,2257,1015,301
+variants,tensor split,both off,B02,1,86,2258,1016,301
+variants,tensor split,both off,B02,1,91,2258,1016,301
+variants,tensor split,both off,B02,1,96,2260,1018,301
+variants,tensor split,both off,B02,1,100,2261,1019,301
+variants,tensor split,both off,B02,1,105,2262,1020,301
+variants,tensor split,both off,B02,1,110,2262,1020,301
+variants,tensor split,both off,B02,1,115,2266,1024,301
+variants,tensor split,both off,B02,1,120,2266,1024,301
+variants,tensor split,both off,B02,1,125,2266,1024,301
+variants,tensor split,both off,B02,1,130,2266,1024,301
+variants,tensor split,both off,B02,1,135,2266,1024,301
+variants,tensor split,both off,B02,1,140,2266,1024,301
+variants,tensor split,both off,B02,1,145,2266,1024,301
+variants,tensor split,both off,B02,1,151,2266,1024,301
+variants,tensor split,both off,B02,1,156,2266,1024,301
+variants,tensor split,both off,B02,1,161,2266,1024,301
+variants,tensor split,both off,B02,1,166,2266,1024,301
+variants,tensor split,both off,B02,1,171,2266,1024,301
+variants,tensor split,both off,B02,1,176,2266,1025,301
+variants,tensor split,both off,B02,1,181,2266,1025,301
+variants,tensor split,both off,B02,1,186,2266,1025,301
+variants,tensor split,both off,B02,1,191,2266,1025,301
+variants,tensor split,both off,B03,1,0,5310,119,0
+variants,tensor split,both off,B03,1,5,2006,808,279
+variants,tensor split,both off,B03,1,10,2200,959,300
+variants,tensor split,both off,B03,1,15,2205,964,300
+variants,tensor split,both off,B03,1,20,2208,967,300
+variants,tensor split,both off,B03,1,25,2229,989,300
+variants,tensor split,both off,B03,1,30,2236,995,301
+variants,tensor split,both off,B03,1,35,2243,1002,301
+variants,tensor split,both off,B03,1,40,2247,1006,301
+variants,tensor split,both off,B03,1,45,2247,1006,301
+variants,tensor split,both off,B03,1,51,2247,1006,301
+variants,tensor split,both off,B03,1,56,2250,1008,301
+variants,tensor split,both off,B03,1,61,2252,1011,301
+variants,tensor split,both off,B03,1,66,2254,1012,301
+variants,tensor split,both off,B03,1,71,2254,1012,301
+variants,tensor split,both off,B03,1,76,2255,1013,301
+variants,tensor split,both off,B03,1,81,2257,1015,301
+variants,tensor split,both off,B03,1,86,2258,1016,301
+variants,tensor split,both off,B03,1,91,2258,1016,301
+variants,tensor split,both off,B03,1,96,2260,1018,301
+variants,tensor split,both off,B03,1,101,2262,1020,301
+variants,tensor split,both off,B03,1,106,2262,1020,301
+variants,tensor split,both off,B03,1,110,2262,1020,301
+variants,tensor split,both off,B03,1,115,2266,1024,301
+variants,tensor split,both off,B03,1,120,2266,1024,301
+variants,tensor split,both off,B03,1,125,2266,1024,301
+variants,tensor split,both off,B03,1,130,2266,1024,301
+variants,tensor split,both off,B03,1,135,2266,1024,301
+variants,tensor split,both off,B03,1,140,2266,1024,301
+variants,tensor split,both off,B03,1,145,2266,1024,301
+variants,tensor split,both off,B03,1,150,2266,1024,301
+variants,tensor split,both off,B03,1,155,2266,1024,301
+variants,tensor split,both off,B03,1,160,2266,1024,301
+variants,tensor split,both off,B03,1,166,2266,1024,301
+variants,tensor split,both off,B03,1,171,2266,1024,301
+variants,tensor split,both off,B03,1,176,2266,1024,301
+variants,tensor split,both off,B03,1,181,2266,1024,301
+variants,tensor split,both off,B03,1,186,2266,1025,301
+variants,tensor split,both off,B03,1,191,2266,1025,301

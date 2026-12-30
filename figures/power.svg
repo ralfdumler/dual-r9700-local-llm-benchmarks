@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1258" viewBox="0 0 1000 1258" role="img" aria-labelledby="title desc">
+<title id="title">Power of both GPUs while eight requests wait for their first token</title><desc id="desc">Combined power of both GPUs during the first wave of eight requests with tensor split, three blocks each. 0.6.0, default settings: almost idle for 4.3 of 9.0 seconds. 1.2.0, default settings: almost idle for 3.7 of 7.2 seconds. 1.2.0, cache off: almost idle for 1.5 of 5.3 seconds. 1.2.0, both copies off: almost idle for 0.0 of 3.1 seconds.</desc>
+<rect width="1000" height="1258" fill="#ffffff"/>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<text x="40.0" y="58.0" font-size="35" fill="#191919" font-weight="600" text-anchor="start">Without the copies, the GPUs no longer pause</text>
+<text x="40.0" y="96.0" font-size="23" fill="#5f5f5f" font-weight="400" text-anchor="start">Qwen3.6-27B, llama.cpp, tensor split. Combined power of both GPUs in watts</text>
+<text x="40.0" y="126.0" font-size="23" fill="#5f5f5f" font-weight="400" text-anchor="start">from the moment eight requests are sent. One line per block.</text>
+<rect x="40.00" y="151.00" width="20.00" height="20.00" fill="#f47230" rx="4" fill-opacity="0.27"/>
+<text x="68.0" y="168.0" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">almost idle: each GPU below 100 W</text>
+<line x1="472.00" y1="149.00" x2="472.00" y2="173.00" stroke="#191919" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 6"/>
+<text x="486.0" y="168.0" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start">all eight requests have a first token</text>
+<text x="40.0" y="220.0" font-size="24" fill="#191919" font-weight="600" text-anchor="start">0.6.0, default settings</text>
+<text x="960.0" y="220.0" font-size="22" fill="#191919" font-weight="400" text-anchor="end">all have a first token after 9.0 s, almost idle for 4.3 s</text>
+<rect x="107.39" y="242.00" width="239.88" height="134.00" fill="#f47230" fill-opacity="0.1"/>
+<rect x="507.46" y="242.00" width="80.09" height="134.00" fill="#f47230" fill-opacity="0.1"/>
+<rect x="747.34" y="242.00" width="40.24" height="134.00" fill="#f47230" fill-opacity="0.1"/>
+<rect x="110.15" y="242.00" width="219.76" height="134.00" fill="#f47230" fill-opacity="0.1"/>
+<rect x="509.43" y="242.00" width="59.97" height="134.00" fill="#f47230" fill-opacity="0.1"/>
+<rect x="748.92" y="242.00" width="40.24" height="134.00" fill="#f47230" fill-opacity="0.1"/>
+<rect x="97.92" y="242.00" width="239.88" height="134.00" fill="#f47230" fill-opacity="0.1"/>
+<rect x="517.71" y="242.00" width="59.58" height="134.00" fill="#f47230" fill-opacity="0.1"/>
+<rect x="757.20" y="242.00" width="39.85" height="134.00" fill="#f47230" fill-opacity="0.1"/>
+<line x1="92.00" y1="376.00" x2="960.00" y2="376.00" stroke="#c2c2c2" stroke-width="1" stroke-linecap="round"/>
+<text x="80.0" y="383.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="end">0</text>
+<line x1="92.00" y1="314.15" x2="960.00" y2="314.15" stroke="#e7e7e7" stroke-width="1" stroke-linecap="round"/>
+<text x="80.0" y="321.2" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="end">300</text>
+<line x1="92.00" y1="252.31" x2="960.00" y2="252.31" stroke="#e7e7e7" stroke-width="1" stroke-linecap="round"/>
+<text x="80.0" y="259.3" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="end">600</text>
+<text x="92.0" y="404.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">0 s</text>
+<text x="249.8" y="404.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">2</text>
+<text x="407.6" y="404.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">4</text>
+<text x="565.5" y="404.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">6</text>
+<text x="723.3" y="404.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">8</text>
+<text x="881.1" y="404.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">10</text>
+<polyline points="97.5,286.5 117.3,353.3 137.0,359.7 157.5,362.0 177.2,361.0 197.7,362.6 217.5,364.9 237.2,361.8 257.7,361.0 277.4,364.0 297.2,363.4 317.7,359.9 337.4,346.5 357.1,317.7 377.7,303.8 397.4,299.3 417.1,279.9 437.6,264.3 457.3,261.4 477.9,273.7 497.6,284.3 517.3,352.5 537.8,358.5 557.6,361.2 577.3,348.8 597.8,313.5 617.5,303.4 637.3,302.4 657.8,279.3 677.5,264.7 697.2,267.2 717.0,271.5 737.5,286.3 757.2,351.7 777.7,358.1 797.4,339.1 817.2,311.7 837.7,286.5 857.4,282.6 877.1,279.3 897.7,263.9 917.4,250.0 937.9,252.7 957.6,253.1" fill="none" stroke="#8c8c8c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="99.9,300.8 120.4,353.3 140.1,360.3 159.9,362.4 179.6,362.0 200.1,361.0 219.8,364.5 239.6,363.2 260.1,361.0 279.8,362.0 299.5,363.8 320.0,360.5 339.8,333.1 359.5,314.2 379.2,299.9 399.7,294.6 419.5,270.7 439.2,264.1 459.7,267.4 479.4,266.3 499.2,309.8 519.7,355.2 539.4,359.3 559.1,361.4 579.7,337.7 599.4,306.3 619.1,301.0 638.8,298.1 659.4,272.5 679.1,263.2 698.8,271.7 719.3,269.6 739.1,312.5 758.8,353.7 779.3,358.9 799.0,330.0 818.8,304.9 839.3,283.0 859.0,283.6 878.7,275.8 898.5,258.5 919.0,251.9 938.7,251.9 959.2,252.9" fill="none" stroke="#8c8c8c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="107.8,338.5 128.3,355.6 148.0,360.7 167.8,363.2 188.3,363.0 208.0,362.8 227.7,361.6 247.5,363.6 268.0,363.2 287.7,361.4 307.4,362.0 327.9,360.5 347.7,322.4 367.4,308.0 387.9,297.7 407.6,294.8 427.4,268.4 447.9,263.2 467.6,272.5 487.3,265.1 507.9,336.2 527.6,355.8 547.3,362.6 567.0,359.5 587.5,325.9 607.3,305.1 627.0,305.5 647.5,290.4 667.2,269.4 687.0,261.8 707.5,274.6 727.2,275.8 746.9,324.3 767.5,355.2 787.2,360.1 806.9,316.4 826.6,296.6 847.2,282.2 866.9,282.6 886.6,271.9 907.1,251.9 926.9,253.1 946.6,253.3" fill="none" stroke="#8c8c8c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="802.00" y1="376.00" x2="802.00" y2="236.00" stroke="#191919" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 6"/>
+<text x="40.0" y="460.0" font-size="24" fill="#191919" font-weight="600" text-anchor="start">1.2.0, default settings</text>
+<text x="960.0" y="460.0" font-size="22" fill="#191919" font-weight="400" text-anchor="end">all have a first token after 7.2 s, almost idle for 3.7 s</text>
+<rect x="111.33" y="482.00" width="199.64" height="134.00" fill="#f47230" fill-opacity="0.1"/>
+<rect x="431.31" y="482.00" width="60.37" height="134.00" fill="#f47230" fill-opacity="0.1"/>
+<rect x="611.62" y="482.00" width="52.81" height="134.00" fill="#f47230" fill-opacity="0.1"/>
+<rect x="115.67" y="482.00" width="199.64" height="134.00" fill="#f47230" fill-opacity="0.1"/>
+<rect x="434.86" y="482.00" width="59.97" height="134.00" fill="#f47230" fill-opacity="0.1"/>
+<rect x="614.77" y="482.00" width="52.85" height="134.00" fill="#f47230" fill-opacity="0.1"/>
+<rect x="110.54" y="482.00" width="179.91" height="134.00" fill="#f47230" fill-opacity="0.1"/>
+<rect x="430.52" y="482.00" width="40.24" height="134.00" fill="#f47230" fill-opacity="0.1"/>
+<rect x="630.95" y="482.00" width="20.12" height="134.00" fill="#f47230" fill-opacity="0.1"/>
+<line x1="92.00" y1="616.00" x2="960.00" y2="616.00" stroke="#c2c2c2" stroke-width="1" stroke-linecap="round"/>
+<text x="80.0" y="623.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="end">0</text>
+<line x1="92.00" y1="554.15" x2="960.00" y2="554.15" stroke="#e7e7e7" stroke-width="1" stroke-linecap="round"/>
+<text x="80.0" y="561.2" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="end">300</text>
+<line x1="92.00" y1="492.31" x2="960.00" y2="492.31" stroke="#e7e7e7" stroke-width="1" stroke-linecap="round"/>
+<text x="80.0" y="499.3" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="end">600</text>
+<text x="92.0" y="644.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">0 s</text>
+<text x="249.8" y="644.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">2</text>
+<text x="407.6" y="644.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">4</text>
+<text x="565.5" y="644.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">6</text>
+<text x="723.3" y="644.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">8</text>
+<text x="881.1" y="644.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">10</text>
+<polyline points="101.5,552.3 121.2,596.4 140.9,599.9 161.4,601.2 181.2,601.2 200.9,601.2 221.4,601.0 241.1,601.4 260.9,601.2 281.4,601.4 301.1,585.3 320.8,531.9 341.4,512.9 361.1,500.6 381.6,493.5 401.3,502.6 421.1,531.3 441.6,596.6 461.3,599.7 481.8,601.0 501.5,542.8 521.3,515.4 541.8,501.8 561.5,493.8 581.2,504.1 601.8,510.9 621.5,593.5 642.0,598.5 661.7,589.4 681.5,537.7 702.0,511.7 721.7,509.4 741.4,508.0 761.9,504.9 781.7,503.0 801.4,498.9 821.9,497.5 841.6,493.8 861.4,493.3 881.9,492.9 901.6,493.8 921.3,493.5 941.9,493.5" fill="none" stroke="#6a4ce2" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="105.4,575.8 125.9,597.7 145.7,600.5 165.4,601.2 185.9,601.2 205.6,601.2 225.4,600.7 245.1,601.2 265.6,601.2 285.3,601.4 305.1,580.1 325.6,530.4 345.3,512.3 365.0,500.1 385.5,493.5 405.3,501.6 425.0,539.1 444.7,596.6 465.2,599.9 485.0,601.2 504.7,537.2 525.2,517.3 544.9,503.9 564.7,494.4 585.2,501.6 604.9,512.3 624.6,594.8 645.2,598.5 664.9,589.4 684.6,537.9 704.3,511.3 724.9,509.8 744.6,508.2 764.3,506.1 784.8,502.8 804.5,499.9 824.3,497.9 844.8,494.4 864.5,494.0 884.2,493.3 904.0,493.8 924.5,493.1 944.2,494.0" fill="none" stroke="#6a4ce2" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="100.7,543.8 120.4,592.5 140.1,598.1 160.7,599.9 180.4,600.5 200.1,600.7 220.6,600.5 240.3,601.0 260.1,600.3 280.6,588.2 300.3,555.4 320.8,545.3 340.6,537.7 360.3,508.0 380.8,497.0 400.5,504.3 420.3,549.8 440.8,594.1 460.5,599.5 481.0,576.4 500.7,547.4 520.5,546.3 541.0,529.2 560.7,502.2 580.4,503.2 601.0,507.2 620.7,576.0 641.2,594.8 660.9,580.3 680.7,550.4 701.2,544.7 720.9,543.8 741.4,538.1 761.1,527.1 780.9,514.4 801.4,502.6 821.1,501.0 840.8,500.6 861.4,498.7 881.1,498.5 900.8,496.6 921.3,495.0 941.1,494.0" fill="none" stroke="#6a4ce2" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="663.51" y1="616.00" x2="663.51" y2="476.00" stroke="#191919" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 6"/>
+<text x="40.0" y="700.0" font-size="24" fill="#191919" font-weight="600" text-anchor="start">1.2.0, cache off</text>
+<text x="960.0" y="700.0" font-size="22" fill="#191919" font-weight="400" text-anchor="end">all have a first token after 5.3 s, almost idle for 1.5 s</text>
+<rect x="141.71" y="722.00" width="39.85" height="134.00" fill="#f47230" fill-opacity="0.1"/>
+<rect x="301.50" y="722.00" width="59.97" height="134.00" fill="#f47230" fill-opacity="0.1"/>
+<rect x="481.42" y="722.00" width="19.73" height="134.00" fill="#f47230" fill-opacity="0.1"/>
+<rect x="204.45" y="722.00" width="59.97" height="134.00" fill="#f47230" fill-opacity="0.1"/>
+<rect x="384.36" y="722.00" width="59.97" height="134.00" fill="#f47230" fill-opacity="0.1"/>
+<rect x="149.21" y="722.00" width="20.12" height="134.00" fill="#f47230" fill-opacity="0.1"/>
+<rect x="309.39" y="722.00" width="59.58" height="134.00" fill="#f47230" fill-opacity="0.1"/>
+<rect x="488.91" y="722.00" width="31.59" height="134.00" fill="#f47230" fill-opacity="0.1"/>
+<line x1="92.00" y1="856.00" x2="960.00" y2="856.00" stroke="#c2c2c2" stroke-width="1" stroke-linecap="round"/>
+<text x="80.0" y="863.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="end">0</text>
+<line x1="92.00" y1="794.15" x2="960.00" y2="794.15" stroke="#e7e7e7" stroke-width="1" stroke-linecap="round"/>
+<text x="80.0" y="801.2" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="end">300</text>
+<line x1="92.00" y1="732.31" x2="960.00" y2="732.31" stroke="#e7e7e7" stroke-width="1" stroke-linecap="round"/>
+<text x="80.0" y="739.3" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="end">600</text>
+<text x="92.0" y="884.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">0 s</text>
+<text x="249.8" y="884.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">2</text>
+<text x="407.6" y="884.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">4</text>
+<text x="565.5" y="884.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">6</text>
+<text x="723.3" y="884.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">8</text>
+<text x="881.1" y="884.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">10</text>
+<polyline points="92.0,759.1 111.7,786.3 131.5,776.2 152.0,836.4 171.7,817.4 191.4,768.8 211.2,751.9 231.7,740.1 251.4,733.8 271.1,744.5 291.6,773.3 311.4,836.0 331.1,839.3 351.6,840.5 371.3,816.0 391.1,762.0 411.6,751.5 431.3,744.1 451.0,738.9 471.6,815.8 491.3,837.2 511.0,809.8 531.5,752.3 551.3,749.0 571.0,747.8 591.5,745.5 611.2,743.2 630.9,739.5 651.5,737.0 671.2,734.8 690.9,733.8 711.4,732.7 731.2,733.1 750.9,733.5 771.4,733.8 791.1,734.0 810.9,733.5 831.4,733.8 851.1,733.1 871.6,734.4 891.3,732.5 911.1,733.5 930.8,733.1 951.3,733.5" fill="none" stroke="#66b873" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="95.2,773.1 114.9,806.3 134.6,761.8 154.3,750.4 174.9,748.2 194.6,760.3 214.3,835.6 234.8,838.9 254.6,841.6 274.3,782.0 294.8,753.5 314.5,746.3 334.3,735.0 354.8,739.7 374.5,739.9 394.2,833.5 414.7,838.3 434.5,840.5 454.2,814.4 474.7,758.9 494.4,809.8 514.2,775.4 534.7,749.0 554.4,749.2 574.1,746.7 594.7,744.3 614.4,741.6 634.1,739.1 654.6,735.8 674.3,734.4 694.1,733.1 714.6,733.8 734.3,732.9 754.0,734.0 773.8,732.5 794.3,733.8 814.0,733.1 833.7,733.5 854.3,732.9 874.0,734.0 893.7,733.1 914.2,733.8 934.0,732.9 953.7,733.8" fill="none" stroke="#66b873" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="99.1,785.5 119.6,768.2 139.3,802.4 159.1,833.1 179.6,799.3 199.3,786.3 219.0,784.1 239.6,765.5 259.3,739.5 279.0,743.4 299.5,749.0 319.3,830.0 339.0,837.0 358.7,839.7 379.2,811.5 399.0,785.5 418.7,784.9 439.2,768.6 458.9,749.8 478.7,757.9 499.2,830.2 518.9,823.2 538.6,790.9 559.1,784.5 578.9,783.4 598.6,777.0 619.1,766.1 638.8,752.9 658.6,742.6 679.1,740.8 698.8,740.6 718.5,738.5 739.1,738.7 758.8,736.8 779.3,734.6 799.0,733.1 818.8,733.8 839.3,732.3 859.0,733.3 878.7,733.3 899.2,732.5 919.0,733.1 938.7,733.3 959.2,732.5" fill="none" stroke="#66b873" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="509.39" y1="856.00" x2="509.39" y2="716.00" stroke="#191919" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 6"/>
+<text x="40.0" y="940.0" font-size="24" fill="#191919" font-weight="600" text-anchor="start">1.2.0, both copies off</text>
+<text x="960.0" y="940.0" font-size="22" fill="#191919" font-weight="400" text-anchor="end">all have a first token after 3.1 s, never idle</text>
+<line x1="92.00" y1="1096.00" x2="960.00" y2="1096.00" stroke="#c2c2c2" stroke-width="1" stroke-linecap="round"/>
+<text x="80.0" y="1103.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="end">0</text>
+<line x1="92.00" y1="1034.15" x2="960.00" y2="1034.15" stroke="#e7e7e7" stroke-width="1" stroke-linecap="round"/>
+<text x="80.0" y="1041.2" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="end">300</text>
+<line x1="92.00" y1="972.31" x2="960.00" y2="972.31" stroke="#e7e7e7" stroke-width="1" stroke-linecap="round"/>
+<text x="80.0" y="979.3" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="end">600</text>
+<text x="92.0" y="1124.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">0 s</text>
+<text x="249.8" y="1124.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">2</text>
+<text x="407.6" y="1124.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">4</text>
+<text x="565.5" y="1124.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">6</text>
+<text x="723.3" y="1124.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">8</text>
+<text x="881.1" y="1124.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="middle">10</text>
+<polyline points="95.2,1012.9 114.9,999.5 134.6,1018.5 155.1,995.6 174.9,989.0 194.6,978.5 215.1,972.9 234.8,992.3 254.6,1005.3 274.3,991.9 294.8,986.7 314.5,986.7 334.3,985.7 354.8,1003.6 374.5,987.2 394.2,986.9 413.9,986.1 434.5,982.4 454.2,978.1 473.9,976.8 494.4,974.6 514.2,973.3 533.9,972.9 554.4,973.3 574.1,972.9 593.9,973.8 613.6,972.9 634.1,973.5 653.8,972.5 673.6,973.5 694.1,972.7 713.8,973.5 733.5,972.9 754.0,973.5 773.8,972.7 793.5,973.5 813.2,973.1 833.7,973.1 853.5,972.9 873.2,1002.6 893.7,1005.3 913.4,1010.7 933.2,994.4 953.7,987.8" fill="none" stroke="#008a17" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="96.7,1015.6 117.3,997.5 137.0,995.4 156.7,998.1 176.4,1011.7 196.9,992.5 216.7,981.8 236.4,974.8 256.9,986.3 276.6,986.7 296.4,1009.4 316.9,994.4 336.6,984.3 356.3,1007.8 376.9,987.8 396.6,988.2 416.3,984.3 436.8,982.4 456.6,979.7 476.3,976.0 496.8,974.8 516.5,972.9 537.0,973.5 556.8,1005.1 576.5,973.3 597.0,973.1 616.7,972.9 636.5,973.8 657.0,972.7 676.7,973.3 696.4,972.9 717.0,973.5 736.7,972.7 756.4,973.5 776.9,972.9 796.7,973.1 816.4,972.9 836.9,973.5 856.6,972.9 876.4,994.8 896.9,999.3 916.6,995.4 936.3,992.3 956.8,1023.0" fill="none" stroke="#008a17" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="99.9,1006.9 120.4,996.8 140.1,990.4 159.9,981.0 180.4,974.4 200.1,986.9 219.8,999.5 240.3,992.1 260.1,988.0 279.8,978.3 300.3,979.1 320.0,981.0 339.8,1009.4 360.3,989.4 380.0,985.9 399.7,984.5 420.3,981.2 440.0,979.1 459.7,976.0 480.2,974.0 500.0,972.9 519.7,972.1 540.2,973.3 559.9,972.7 579.7,972.3 600.2,973.1 619.9,972.9 639.6,972.1 660.1,972.9 679.9,973.1 699.6,972.1 720.1,973.1 739.8,973.1 759.6,972.3 780.1,972.9 799.8,972.9 819.5,972.3 840.1,973.5 859.8,994.6 880.3,996.0 900.0,991.9 919.8,986.1 940.3,980.1 960.0,988.2" fill="none" stroke="#008a17" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="336.94" y1="1096.00" x2="336.94" y2="956.00" stroke="#191919" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 6"/>
+<text x="40.0" y="1174.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="start">By default, llama-server copies model states to system memory while the GPUs wait.</text>
+<text x="40.0" y="1202.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="start">Cache off: --cache-ram 0. Both copies off: --cache-ram 0 --ctx-checkpoints 0.</text>
+<text x="40.0" y="1230.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="start">About four readings per second. The darker the orange, the more of the three blocks were idle.</text>
+</g></svg>
